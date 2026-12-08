@@ -1,10 +1,1466 @@
 [
   {
-    "title": "Mother of Henry Nowak's killer set for early prison release",
+    "title": "Глава МОК сделала заявление о бойкотах в спорте",
+    "source": "lenta.ru",
+    "time": "2026-12-08T10:00:34+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/glava-mok-sdelala-zayavlenie-o-boykotah-v-sporte/",
+    "excerpt": "Глава МОК сделала заявление о бойкотах в спорте"
+  },
+  {
+    "title": "В Кузбассе завели дело из-за гибели женщины и пятерых детей",
+    "source": "ria.ru",
+    "time": "2026-12-08T10:00:32+00:00",
+    "link": "https://ria.ru/20261208/kuzbass-2136925177.html",
+    "excerpt": "В Кузбассе завели дело из-за гибели женщины и пятерых детей"
+  },
+  {
+    "title": "В Полтавской области ввели аварийные отключения энергоснабжения",
+    "source": "ria.ru",
+    "time": "2026-12-08T10:00:22+00:00",
+    "link": "https://ria.ru/20261208/ukraina-2136925012.html",
+    "excerpt": "В Полтавской области ввели аварийные отключения энергоснабжения"
+  },
+  {
+    "title": "Молодые семьи могут узнать о мерах поддержки на портале \"Госуслуги\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T10:00:10+00:00",
+    "link": "https://ria.ru/20261208/semi--2136924863.html",
+    "excerpt": "Молодые семьи могут узнать о мерах поддержки на портале \"Госуслуги\""
+  },
+  {
+    "title": "Неуклонно следовать великому пути: что нужно для глобальной безопасности",
+    "source": "ria.ru",
+    "time": "2026-12-08T10:00:00+00:00",
+    "link": "https://ria.ru/20261208/globalnye-vyzovy-2136920869.html",
+    "excerpt": "Неуклонно следовать великому пути: что нужно для глобальной безопасности"
+  },
+  {
+    "title": "Стало известно о предстоящих переговорах по Украине на саммите G20",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:58:35+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/erdogan/",
+    "excerpt": "Стало известно о предстоящих переговорах по Украине на саммите G20"
+  },
+  {
+    "title": "В Конгрессе потребуют вынести Трампу импичмент",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:57:21+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-kongresse-potrebuyut-vynesti-trampu-impichment/",
+    "excerpt": "В Конгрессе потребуют вынести Трампу импичмент"
+  },
+  {
+    "title": "Шадаев объяснил, почему владельцы iPhone не могут пользоваться 5G в России",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:57:12+00:00",
+    "link": "https://ria.ru/20261208/iphone-2136924304.html",
+    "excerpt": "Шадаев объяснил, почему владельцы iPhone не могут пользоваться 5G в России"
+  },
+  {
+    "title": "В Белгородской области дрон ВСУ атаковал автобус, пострадала женщина",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:57:05+00:00",
+    "link": "https://ria.ru/20261208/bespilotnik-2136923985.html",
+    "excerpt": "В Белгородской области дрон ВСУ атаковал автобус, пострадала женщина"
+  },
+  {
+    "title": "Мосгорсуд встал на сторону Сафонова в деле о разделе Mercedes при разводе",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:57:05+00:00",
+    "link": "https://ria.ru/20261208/safonov-2136924107.html",
+    "excerpt": "Мосгорсуд встал на сторону Сафонова в деле о разделе Mercedes при разводе"
+  },
+  {
+    "title": "\"История закончена\": мать Костылевой поставила точку в скандале с Плющенко",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:56:17+00:00",
+    "link": "https://ria.ru/20261208/plyuschenko-2136923710.html",
+    "excerpt": "\"История закончена\": мать Костылевой поставила точку в скандале с Плющенко"
+  },
+  {
+    "title": "Новое увольнение Хуанга из Nvidia назвали вполне возможным",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:55:11+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/novoe-uvolnenie-huanga-iz-nvidia-nazvali-vpolne-vozmozhnym/",
+    "excerpt": "Новое увольнение Хуанга из Nvidia назвали вполне возможным"
+  },
+  {
+    "title": "В парламенте Кыргызстана рассмотрят договор о вечной дружбе с Китаем",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:55:06+00:00",
+    "link": "https://rg.ru/2026/12/08/v-parlamente-kyrgyzstana-rassmotriat-dogovor-o-vechnoj-druzhbe-s-kitaem.html",
+    "excerpt": "Депутаты парламента (Жогорку Кенеша) Кыргызстана рассмотрят законопроект о ратификации Договора о вечном добрососедстве, дружбе и сотрудничестве между республикой и Китаем, который был подписан в августе 2026 года в Бишкеке в ходе государственного…"
+  },
+  {
+    "title": "На Урале в ДТП из-за выскочившей на дорогу косули погиб 18-летний подросток",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:54:39+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-urfo/na-urale-v-dtp-iz-za-vyskochivshej-na-dorogu-kosuli-pogib-18-letnij-podrostok.html",
+    "excerpt": "В Челябинской области на трассе произошло ДТП: водитель не справился с управлением, пытаясь избежать столкновения с косулей, в результате погиб 18-летний пассажир."
+  },
+  {
+    "title": "Россия добилась полной независимости при создании вооружений",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:53:47+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/rossiya-dobilas-polnoy-nezavisimosti-pri-sozdanii-vooruzheniy/",
+    "excerpt": "Россия добилась полной независимости при создании вооружений"
+  },
+  {
+    "title": "США могут достичь потолка госдолга уже в конце января 2027 года",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:53:42+00:00",
+    "link": "https://ria.ru/20261208/gosdolg-2136923508.html",
+    "excerpt": "США могут достичь потолка госдолга уже в конце января 2027 года"
+  },
+  {
+    "title": "Долг Apple по штрафам в России вырос на 23 миллиона рублей",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:53:31+00:00",
+    "link": "https://ria.ru/20261208/dolg-2136923353.html",
+    "excerpt": "Долг Apple по штрафам в России вырос на 23 миллиона рублей"
+  },
+  {
+    "title": "Стало известно о подготовке Европы к войне с Россией",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:53:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/stalo-izvestno-o-podgotovke-evropy-k-voyne-s-rossiey/",
+    "excerpt": "Стало известно о подготовке Европы к войне с Россией"
+  },
+  {
+    "title": "Пытавшийся помочь спасти брата россиянин выслушал приговор",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:53:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/pytavshiysya-pomoch-spasti-brata-rossiyanin-vyslushal-prigovor/",
+    "excerpt": "Пытавшийся помочь спасти брата россиянин выслушал приговор"
+  },
+  {
+    "title": "Гидролог объяснила появление \"ледяных яиц\" в море в Архангельской области",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:52:33+00:00",
+    "link": "https://ria.ru/20261208/more-2136923167.html",
+    "excerpt": "Гидролог объяснила появление \"ледяных яиц\" в море в Архангельской области"
+  },
+  {
+    "title": "Режиссер Шерешевский рассказал о создании пьесы \"поверх\" оригинального сочинения",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:52:20+00:00",
+    "link": "https://rg.ru/2026/12/08/rezhisser-shereshevskij-rasskazal-o-sozdanii-pesy-poverh-originalnogo-sochineniia.html",
+    "excerpt": "Все помнят, как Буратино с помощью золотого ключика открыл некий \"портал\" в свою мечту. У Петра Шерешевского, главного режиссера Московского театра юного зрителя, своя версия, что ждет деревянного человечка и его друзей. Чем она будет отличаться от…"
+  },
+  {
+    "title": "Россиянин погиб в ДТП с мотоциклом в Таиланде",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:52:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/rossiyanin-pogib-v-dtp-s-mototsiklom-v-tailande/",
+    "excerpt": "Россиянин погиб в ДТП с мотоциклом в Таиланде"
+  },
+  {
+    "title": "Врач Орлова объяснила, почему зимой сложнее вставать по утрам",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:51:06+00:00",
+    "link": "https://rg.ru/2026/12/08/vrach-orlova-obiasnila-pochemu-zimoj-slozhnee-vstavat-po-utram.html",
+    "excerpt": "В зимнее время года люди часто просыпаются до восхода солнца, что влияет на эмоциональное состояние и уровень работоспособности в течение дня. Об этом заявила врач-кардиолог Гульнара Орлова."
+  },
+  {
+    "title": "На Ямале испытали технологию укрепления зимников полимерами",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:50:23+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-urfo/na-iamale-ispytali-tehnologiiu-ukrepleniia-zimnikov-polimerami.html",
+    "excerpt": "На Ямале испытали технологию укрепления зимников полимерами. Она повышает износостойкость, улучшает сцепление и продлевает срок эксплуатации трасс весной примерно на месяц."
+  },
+  {
+    "title": "Охлобыстин назвал себя старым дураком после скандала с маленькой девочкой",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:50:02+00:00",
+    "link": "https://ria.ru/20261208/ohlobystin-2136922725.html",
+    "excerpt": "Охлобыстин назвал себя старым дураком после скандала с маленькой девочкой"
+  },
+  {
+    "title": "Эксперт Кнутов рассказал, как меняется война за ресурсы в эпоху ИИ",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:49:08+00:00",
+    "link": "https://rg.ru/2026/12/08/ekspert-knutov-rasskazal-kak-meniaetsia-vojna-za-resursy-v-epohu-ii.html",
+    "excerpt": "Еще недавно казалось, что с появлением высокоточного оружия, беспилотников и искусственного интеллекта войны станут чуть ли не молниеносными. Получилось с точностью до наоборот: оружие совершенствуется, а конфликты растягиваются на годы. Появился…"
+  },
+  {
+    "title": "Эксперт прокомментировал планы Литвы ограничить транзит для россиян",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:49:07+00:00",
+    "link": "https://ria.ru/20261208/litva-2136922479.html",
+    "excerpt": "Эксперт прокомментировал планы Литвы ограничить транзит для россиян"
+  },
+  {
+    "title": "Евкуров раскрыл новую тактику ВС РФ по борьбе с дронами",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:48:04+00:00",
+    "link": "https://rg.ru/2026/12/08/evkurov-raskryl-novuiu-taktiku-vs-rf-po-borbe-s-dronami.html",
+    "excerpt": "Армия России перешла на новые методы противодействия БПЛА противника. Их используют уже на этапе обучения военнослужащих."
+  },
+  {
+    "title": "Янковский возмутился критикой Охлобыстина в адрес дошкольницы",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:48:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/yankovskiy-vozmutilsya-kritikoy-ohlobystina-v-adres-doshkolnitsy/",
+    "excerpt": "Янковский возмутился критикой Охлобыстина в адрес дошкольницы"
+  },
+  {
+    "title": "Эрмитаж сделал бесплатным вход для посетителей до 18 лет",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:47:08+00:00",
+    "link": "https://rg.ru/2026/12/08/ermitazh-sdelal-besplatnym-vhod-dlia-posetitelej-do-18-let.html",
+    "excerpt": "К многочисленным льготам Эрмитажа добавилась еще одна - теперь вход в музей стал бесплатным для посетителей до 18 лет. Подарок приурочили ко Дню рождения Эрмитажа, который ежегодно отмечается 7 декабря, в праздник Святой Екатерины."
+  },
+  {
+    "title": "Украинского футбольного тренера мобилизовали сразу после увольнения из клуба",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:47:06+00:00",
+    "link": "https://rg.ru/2026/12/08/ukrainskogo-futbolnogo-trenera-mobilizovali-srazu-posle-uvolneniia-iz-kluba.html",
+    "excerpt": "Украинского футбольного тренера забрали в ТЦК сразу после расторжения контракта. Об этом сообщает портал ukrfootball.ua."
+  },
+  {
+    "title": "В Архангельске отправили в колонию участника убийства депутата Медуницына",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:45:09+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-szfo/v-arhangelske-otpravili-v-koloniiu-uchastnika-ubijstva-deputata-medunicyna.html",
+    "excerpt": "В Архангельске суд приговорил Олега Белокопытова к 11 годам колонии за участие в убийстве депутата Медуницына и покушении на убийство коммерсанта в 2005 году."
+  },
+  {
+    "title": "Eisenkot-led government 'by no means in the bag,' says former Israeli spokesperson Eylon Levi",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:45:06+00:00",
+    "link": "https://www.euronews.com/video/2026/12/08/eisenkot-led-government-by-no-means-in-the-bag-says-former-israeli-spokesperson-eylon-levi",
+    "excerpt": "Eylon Levi, a former Israeli spokesperson, speaks to Euronews giving his comment on the potential Eisenkot-led government, and Eisenkot's challenges to have his coalition confirmed by the Knesset."
+  },
+  {
+    "title": "Путин наградил пловца Корнева орденом Дружбы",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:45:02+00:00",
+    "link": "https://rg.ru/2026/12/08/putin-nagradil-plovca-korneva-ordenom-druzhby.html",
+    "excerpt": "Президент России Владимир Путин наградил российского пловца Егора Корнева орденом Дружбы. Государственные награды получили и другие представители водных видов спорта."
+  },
+  {
+    "title": "Анфиса Чехова показала внешность сына",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:45:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/anfisa-chehova-pokazala-vneshnost-syna/",
+    "excerpt": "Анфиса Чехова показала внешность сына"
+  },
+  {
+    "title": "Дилеры подняли цены на запчасти популярных российских машин",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:45:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/dilery-podnyali-tseny-na-zapchasti-populyarnyh-rossiyskih-mashin/",
+    "excerpt": "Дилеры подняли цены на запчасти популярных российских машин"
+  },
+  {
+    "title": "Зеленский признался в использовании иностранных лидеров в качестве ПВО",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:45:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/zelenskiy-priznalsya-v-ispolzovanii-inostrannyh-liderov-v-kachestve-pvo/",
+    "excerpt": "Зеленский признался в использовании иностранных лидеров в качестве ПВО"
+  },
+  {
+    "title": "На Нововоронежской АЭС выбрали лучших молодых специалистов года",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:44:48+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-cfo/na-novovoronezhskoj-aes-vybrali-luchshih-molodyh-specialistov-goda.html",
+    "excerpt": "Атомщики представили свои проекты и профессиональные достижения на конкурсе \"Энергия молодых\"."
+  },
+  {
+    "title": "Партия \"Новые люди\" обратилась в СК из-за высказываний блогеров о женщинах",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:44:41+00:00",
+    "link": "https://ria.ru/20261208/lyudi-2136921809.html",
+    "excerpt": "Партия \"Новые люди\" обратилась в СК из-за высказываний блогеров о женщинах"
+  },
+  {
+    "title": "Конгресс \"Ядерная медицина-2026\" собрал 1,2 тыс специалистов в Петербурге",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:44:40+00:00",
+    "link": "https://ria.ru/20261208/kongress-2136914584.html",
+    "excerpt": "Конгресс \"Ядерная медицина-2026\" собрал 1,2 тыс специалистов в Петербурге"
+  },
+  {
+    "title": "На Украине футбольного тренера мобилизовали сразу после увольнения из клуба",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:44:20+00:00",
+    "link": "https://ria.ru/20261208/ukraina-2136921552.html",
+    "excerpt": "На Украине футбольного тренера мобилизовали сразу после увольнения из клуба"
+  },
+  {
+    "title": "Зеленский выдвинул Западу наглое требование в отношении России",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:44:15+00:00",
+    "link": "https://ria.ru/20261208/zelenskiy-2136921433.html",
+    "excerpt": "Зеленский выдвинул Западу наглое требование в отношении России"
+  },
+  {
+    "title": "В Москве ребенок упал с третьего этажа ТЦ",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:44:02+00:00",
+    "link": "https://rg.ru/2026/12/08/v-moskve-rebenok-upal-s-tretego-etazha-tc.html",
+    "excerpt": "На северо-западе Москвы ребенок упал с третьего этажа торгового центра, сообщает столичное ГСУ СК в МАХ-канале ."
+  },
+  {
+    "title": "Как отдыхаем на Новый год 2027",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:43:29+00:00",
+    "link": "https://rg.ru/post/kak-otdyhaem-na-novyj-god.html",
+    "excerpt": "Новогодние каникулы 2027 года продлятся 11 дней. Смотрите календарь выходных, даты праздников, переносы, первый рабочий день и варианты продления отпуска."
+  },
+  {
+    "title": "Mother of Henry Nowak's killer detained after early jail sentence release",
     "source": "feeds.bbci.co.uk",
-    "time": "2026-12-08T08:43:23+00:00",
+    "time": "2026-12-08T09:42:38+00:00",
     "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-    "excerpt": "Vickrum Digwa's mother Kiran Kaur was jailed for three years in July for assisting an offender."
+    "excerpt": "The government confirms it intends to deport Kiran Kaur, who is an Indian national."
+  },
+  {
+    "title": "Корейский кроссовер по льготному утильсбору: названы плюсы и минусы Kia Seltos",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:42:03+00:00",
+    "link": "https://rg.ru/2026/12/08/korejskij-krossover-po-lgotnomu-utilsboru-nazvany-pliusy-i-minusy-kia-seltos.html",
+    "excerpt": "Весной в Китае стартовали продажи второго поколения Kia Seltos. Однако модель с турбомотором мощностью 200 лошадиных сил не подпадает под льготную ставку утилизационного сбора, что делает ее дороже. Для тех, кто ищет более доступный вариант…"
+  },
+  {
+    "title": "В России могут запретить самостоятельно оформлять сим-карты до 18 лет",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:42:01+00:00",
+    "link": "https://rg.ru/2026/12/08/v-rossii-mogut-zapretit-samostoiatelno-oformliat-sim-karty-do-18-let.html",
+    "excerpt": "Глава комитета Госдумы по информационной политике, информационным технологиям и связи Сергей Боярский (\"Единая Россия\") сообщил о предложении ввести в России запрет на самостоятельное оформление сим-карт лицами младше 18 лет. Такое табу может стать…"
+  },
+  {
+    "title": "Разведчик Немец рассказал об отправке командованием ВСУ стариков на передовую",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:42:01+00:00",
+    "link": "https://rg.ru/2026/12/08/razvedchik-nemec-rasskazal-ob-otpravke-komandovaniem-vsu-starikov-na-peredovuiu.html",
+    "excerpt": "Командование ВСУ направляет на линию боевого соприкосновения пожилых людей, рассказал в интервью ТАСС боец разведбата группировки войск \"Север\" с позывным Немец."
+  },
+  {
+    "title": "Пенсионерка из Сочи отдала мошенникам 93 миллиона рублей",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:42:01+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/pensionerka-iz-sochi-otdala-moshennikam-93-milliona-rublej.html",
+    "excerpt": "Курьер, забравший у сочинской пенсионерки 93 миллиона рублей, предстанет перед судом в Сочи, сообщили в ГУ МВД России по Краснодарскому краю."
+  },
+  {
+    "title": "Российские операторы связи запустили 5G в 71 городе",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:41:44+00:00",
+    "link": "https://ria.ru/20261208/5g-2136920685.html",
+    "excerpt": "Российские операторы связи запустили 5G в 71 городе"
+  },
+  {
+    "title": "Комик Щербаков извинился за шутку о девятилетней девочке",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:41:03+00:00",
+    "link": "https://ria.ru/20261208/scherbakov-2136920164.html",
+    "excerpt": "Комик Щербаков извинился за шутку о девятилетней девочке"
+  },
+  {
+    "title": "Оценены последствия передачи Украине дальнобойных ракет для ударов по России",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:41:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/otseneny-posledstviya-peredachi-ukraine-dalnoboynyh-raket-dlya-udarov-po-rossii/",
+    "excerpt": "Оценены последствия передачи Украине дальнобойных ракет для ударов по России"
+  },
+  {
+    "title": "Глава ДНР рассказал о паспортизации жителей двух городов",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:40:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/glava-dnr-rasskazal-o-pasportizatsii-zhiteley-dvuh-gorodov/",
+    "excerpt": "Глава ДНР рассказал о паспортизации жителей двух городов"
+  },
+  {
+    "title": "В России откажутся от идеи заменить иностранные газовые турбины",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:39:38+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/a-zachem/",
+    "excerpt": "В России откажутся от идеи заменить иностранные газовые турбины"
+  },
+  {
+    "title": "В Иваново завели дело после нападения мужчины с ножом на женщину",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:39:31+00:00",
+    "link": "https://ria.ru/20261208/ivanovo-2136919815.html",
+    "excerpt": "В Иваново завели дело после нападения мужчины с ножом на женщину"
+  },
+  {
+    "title": "Flight MH370 still a 'needle in a haystack,' says travel expert Eoghan Corry as authorities resume search",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:39:25+00:00",
+    "link": "https://www.euronews.com/video/2026/12/08/flight-mh370-still-a-needle-in-a-haystack-says-travel-expert-eoghan-corry-as-authorities-r",
+    "excerpt": "Eoghan Corry, travel & aviation expert, speaks to Euronews on the recent announcement that the search for missing flight Malaysia Airlines MH370 has restarted."
+  },
+  {
+    "title": "Слышать, а не светиться: В Крыму испытывают обнаружитель дронов \"Фронтера-6\"",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:39:23+00:00",
+    "link": "https://rg.ru/2026/12/08/slyshat-a-ne-svetitsia-v-krymu-ispytyvaiut-obnaruzhitel-dronov-frontera-6.html",
+    "excerpt": "На севере Крыма проходят испытания модуля анализатора спектра \"Фронтера-6\". Устройство разработано предприятием КБ РТБ, входящим в контур АНО \"Центр беспилотных систем и технологий\" (ЦБСТ)."
+  },
+  {
+    "title": "В Адыгее осудили мужчину, из-за которого утонул ребенок во время процедур",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:38:47+00:00",
+    "link": "https://ria.ru/20261208/adygeja-2136919490.html",
+    "excerpt": "В Адыгее осудили мужчину, из-за которого утонул ребенок во время процедур"
+  },
+  {
+    "title": "Глава МОК выступила против бойкотов и политического вмешательства в спорт",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:38:38+00:00",
+    "link": "https://ria.ru/20261208/mok-2136919205.html",
+    "excerpt": "Глава МОК выступила против бойкотов и политического вмешательства в спорт"
+  },
+  {
+    "title": "В России создали референсную последовательность генома человека",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:38:38+00:00",
+    "link": "https://ria.ru/20261208/genom-2136919022.html",
+    "excerpt": "В России создали референсную последовательность генома человека"
+  },
+  {
+    "title": "Названа угроза для роста ВВП России",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:38:22+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/malo-potreblyaete/",
+    "excerpt": "Названа угроза для роста ВВП России"
+  },
+  {
+    "title": "Полиция выдворила из Финляндии российских спортсменов-юниоров",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:38:04+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/politsiya-vydvorila-iz-finlyandii-rossiyskih-sportsmenov-yuniorov/",
+    "excerpt": "Полиция выдворила из Финляндии российских спортсменов-юниоров"
+  },
+  {
+    "title": "Сотрудница российского банка тайно оформила кредиты на клиентов на 70 миллионов рублей",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:38:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/sotrudnitsa-rossiyskogo-banka-tayno-oformila-kredity-na-klientov-na-70-millionov-rubley/",
+    "excerpt": "Сотрудница российского банка тайно оформила кредиты на клиентов на 70 миллионов рублей"
+  },
+  {
+    "title": "Херсонская область подписала соглашение о стратегическом сотрудничестве с банком",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:38:00+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/hersonskaia-oblast-podpisala-soglashenie-o-strategicheskom-sotrudnichestve-s-bankom.html",
+    "excerpt": "Сбер и Правительство Херсонской области подписали соглашение о стратегическом сотрудничестве, которое задает долгосрочный вектор партнерства банка и региона на ближайшие пять лет. Документ охватывает широкий спектр направлений - от зарплатных…"
+  },
+  {
+    "title": "Low traffic congestion and few ‘lost’ reviews: These are Europe’s easiest cities to navigate as tourists",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:37:34+00:00",
+    "link": "https://www.euronews.com/2026/12/08/low-traffic-congestion-and-few-lost-reviews-these-are-europes-easiest-cities-to-navigate-a",
+    "excerpt": "New research has looked at traffic congestion and online reviews across 50 European cities to rank the destinations that are easiest for travellers to explore."
+  },
+  {
+    "title": "European far-right masks 'language of disintegration' to sanitise political programmes, says political analyst",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:37:00+00:00",
+    "link": "https://www.euronews.com/video/2026/12/08/european-far-right-masks-language-of-disintegration-to-sanitise-political-programmes-says-",
+    "excerpt": "Nathalie Tocci, a professor at Johns Hopkins School of Advanced International Studies, speaks to Euronews about the rise of the European far-right."
+  },
+  {
+    "title": "В Петербурге задержан мужчина, устроивший стрельбу в жилом доме",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:36:52+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-szfo/v-peterburge-zaderzhan-muzhchina-ustroivshij-strelbu-v-zhilom-dome.html",
+    "excerpt": "В Северной столице нарядом полиции задержан 50-летний местный житель, решивший пострелять в парадном одного из домов Выборгского района. Об этом сообщили в региональном главке МВД России."
+  },
+  {
+    "title": "Раскрыта тайна восточных \"гостей\" Московского Кремля - этим драконам 600 лет",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:36:43+00:00",
+    "link": "https://rodina-history.ru/2026/12/08/raskryta-tajna-vostochnyh-gostej-moskovskogo-kremlia-etim-hishchnikam-600-let.html",
+    "excerpt": "Сотрудники Института археологии РАН и Национального исследовательского центра \"Курчатовский институт\" изучили фрагменты пластины с рельефным орнаментом в виде двух драконов. Их обнаружили при археологических раскопках в Тайницком саду Московского…"
+  },
+  {
+    "title": "Глава МИД Китая сделал заявление об отношениях с Россией на встрече с Шойгу",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:35:21+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/glava-mid-kitaya-sdelal-zayavlenie-na-vstreche-s-shoygu-ob-otnosheniyah-s-rossiey/",
+    "excerpt": "Глава МИД Китая сделал заявление об отношениях с Россией на встрече с Шойгу"
+  },
+  {
+    "title": "Биолог предупредила о смертельной опасности популярной биодобавки из одного фрукта",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:35:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/biolog-predupredila-o-smertelnoy-opasnosti-populyarnoy-biodobavki-iz-odnogo-frukta/",
+    "excerpt": "Биолог предупредила о смертельной опасности популярной биодобавки из одного фрукта"
+  },
+  {
+    "title": "Кафе в эстонской Нарве оказались на грани закрытия, пишут СМИ",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:33:14+00:00",
+    "link": "https://ria.ru/20261208/narva-2136918280.html",
+    "excerpt": "Кафе в эстонской Нарве оказались на грани закрытия, пишут СМИ"
+  },
+  {
+    "title": "Раскрыта опасность даже небольших доз популярных напитков",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:33:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/raskryta-opasnost-dazhe-nebolshih-doz-populyarnyh-napitkov/",
+    "excerpt": "Раскрыта опасность даже небольших доз популярных напитков"
+  },
+  {
+    "title": "СК назвал причину гибели матери и пятерых детей в Кузбассе",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:32:41+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-sibfo/sk-nazval-prichinu-gibeli-materi-i-piateryh-detej-v-kuzbasse.html",
+    "excerpt": "В Кузбассе СК возбудил уголовное дело по факту трагической гибели матери и пятерых детей в Белове."
+  },
+  {
+    "title": "Бортников заявил о наращивании активности международных террористов",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:31:40+00:00",
+    "link": "https://ria.ru/20261208/terroristy-2136917838.html",
+    "excerpt": "Бортников заявил о наращивании активности международных террористов"
+  },
+  {
+    "title": "Лукашенко заявил о деградации и политизации международного сотрудничества",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:31:29+00:00",
+    "link": "https://ria.ru/20261208/lukashenko-2136917656.html",
+    "excerpt": "Лукашенко заявил о деградации и политизации международного сотрудничества"
+  },
+  {
+    "title": "Yle: Финляндия не хочет становиться участником украинского конфликта",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:31:04+00:00",
+    "link": "https://rg.ru/2026/12/08/yle-finliandiia-ne-hochet-stanovitsia-uchastnikom-ukrainskogo-konflikta.html",
+    "excerpt": "Украина больше не получает от Финляндии той же безусловной поддержки, что была в первые годы войны, пишет специальный корреспондент Yle по НАТО Мария Стенроос. Согласно источникам Yle, Финляндия уже передала Украине устаревшую военную технику. Она…"
+  },
+  {
+    "title": "Запах выдал устроившего несколько жестоких расправ россиянина",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:31:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/zapah-vydal-ustroivshego-neskolko-zhestokih-rasprav-rossiyanina/",
+    "excerpt": "Запах выдал устроившего несколько жестоких расправ россиянина"
+  },
+  {
+    "title": "Популярность Ле Пен среди французов объяснили",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:31:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/populyarnost-le-pen-sredi-frantsuzov-ob-yasnili/",
+    "excerpt": "Популярность Ле Пен среди французов объяснили"
+  },
+  {
+    "title": "На Госуслугах запущены новые цифровые сервисы для студентов и молодых семей",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:30:44+00:00",
+    "link": "https://rg.ru/2026/12/08/na-gosuslugah-zapushcheny-novye-cifrovye-servisy-dlia-studentov-i-molodyh-semej.html",
+    "excerpt": "На Госуслугах запущены четыре новые \"жизненные ситуации\", утвержденные к реализации до конца 2026 года правительственной подкомиссией по вопросам повышения качества оказания государственных услуг: \"Молодая семья\", \"Финансовая грамотность\", \"Я -…"
+  },
+  {
+    "title": "Лукашенко провел историческую встречу с лидером постсоветской страны",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:30:22+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/lukashenko-provel-istoricheskuyu-vstrechu-s-liderom-postsovetskoy-strany/",
+    "excerpt": "Лукашенко провел историческую встречу с лидером постсоветской страны"
+  },
+  {
+    "title": "Самолет-разведчик НАТО пролетел недалеко от Калининградской области",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:29:47+00:00",
+    "link": "https://ria.ru/20261208/samolet-2136917214.html",
+    "excerpt": "Самолет-разведчик НАТО пролетел недалеко от Калининградской области"
+  },
+  {
+    "title": "Клинические исследования препарата от СМА начнутся в 2027 году",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:29:38+00:00",
+    "link": "https://ria.ru/20261208/rossija-2136917059.html",
+    "excerpt": "Клинические исследования препарата от СМА начнутся в 2027 году"
+  },
+  {
+    "title": "Прокуратура потребовала убрать снежные завалы в Ставрополе",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:28:45+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-skfo/prokuratura-potrebovala-ubrat-snezhnye-zavaly-v-stavropole.html",
+    "excerpt": "После обильного снегопада власти Ставрополя не справились с уборкой улиц. В результате пешеходные переходы оказались заблокированы снежными завалами. Это может стать причиной ДТП, сообщает пресс-служба прокуратуры края."
+  },
+  {
+    "title": "US ambassador defends Polish president over Hanukkah row",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:28:40+00:00",
+    "link": "https://www.euronews.com/2026/12/08/us-ambassador-defends-polish-president-over-hanukkah-row",
+    "excerpt": "The row comes as the speaker of parliament apologised again for a far-right politician's use of a fire extinguisher on the festival's candles in 2023."
+  },
+  {
+    "title": "Журналисты сообщили о планах оставить Набиуллину во главе Банка России после 2027 года",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:28:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/zhurnalisty-soobschili-o-planah-ostavit-nabiullinu-vo-glave-banka-rossii-posle-2027-goda/",
+    "excerpt": "Журналисты сообщили о планах оставить Набиуллину во главе Банка России после 2027 года"
+  },
+  {
+    "title": "Более 600 малых предприятий открылись по итогам прохождения программы ПСБ",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:27:32+00:00",
+    "link": "https://ria.ru/20261208/predpriyatiya-2136916922.html",
+    "excerpt": "Более 600 малых предприятий открылись по итогам прохождения программы ПСБ"
+  },
+  {
+    "title": "В Кузбассе мать и пятеро детей отравились угарным газом",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:27:09+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-sibfo/v-kuzbasse-mat-i-piatero-detej-otravilis-ugarnym-gazom.html",
+    "excerpt": "В Кузбассе следователи выясняют обстоятельства гибели шести человек на территории Беловского городского округа."
+  },
+  {
+    "title": "В России заморозили счета причастных к терроризму на миллиард рублей",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:27:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-zamorozili-scheta-prichastnyh-k-terrorizmu-na-milliard-rubley/",
+    "excerpt": "В России заморозили счета причастных к терроризму на миллиард рублей"
+  },
+  {
+    "title": "Спасший дикого кота Герой России рассказал о своей судьбе и любви к животным",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:26:46+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-dfo/spasshij-dikogo-kota-geroj-rossii-rasskazal-o-svoej-sudbe-i-liubvi-k-zhivotnym.html",
+    "excerpt": "Герой России Алексей Кривуля из Приморского края с детства не терпел жестокости к животным и всегда защищал их - в его доме всегда жили кошки, а однажды он спас даже японскую цаплю с простреленным крылом. Сейчас же он спас дикую пятнистую кошку. О…"
+  },
+  {
+    "title": "Новый мусоросортировочный комплекс открыли в Якутске",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:25:31+00:00",
+    "link": "https://ria.ru/20261208/musor-2136916572.html",
+    "excerpt": "Новый мусоросортировочный комплекс открыли в Якутске"
+  },
+  {
+    "title": "Европа отобрала из ПХГ уже почти треть закачанного к зиме газа",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:25:18+00:00",
+    "link": "https://ria.ru/20261208/evropa-2136916358.html",
+    "excerpt": "Европа отобрала из ПХГ уже почти треть закачанного к зиме газа"
+  },
+  {
+    "title": "Зеленский выступил со странным заявлением о западных лидерах",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:24:17+00:00",
+    "link": "https://ria.ru/20261208/zelenskiy-2136916194.html",
+    "excerpt": "Зеленский выступил со странным заявлением о западных лидерах"
+  },
+  {
+    "title": "MPs to vote on £3bn plan to help renovate Parliament",
+    "source": "feeds.bbci.co.uk",
+    "time": "2026-12-08T09:24:13+00:00",
+    "link": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+    "excerpt": "A decision on plans for a longer-term, more expensive restoration of the Houses of Parliament is expected in 2030."
+  },
+  {
+    "title": "В Нижнем Новгороде накрыли сеть борделей с мигрантами",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:24:08+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-pfo/v-nizhnem-novgorode-nakryli-set-bordelej-s-migrantami.html",
+    "excerpt": "В Нижегородской области правоохранительные органы пресекли деятельность организованной группы, которая занималась незаконной миграцией и вовлечением женщин в занятие проституцией. Как сообщила официальный представитель МВД России Ирина Волк,…"
+  },
+  {
+    "title": "Бортников заявил о росте интенсивности атак Киева на объекты ТЭК",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:24:05+00:00",
+    "link": "https://ria.ru/20261208/nak-2136915996.html",
+    "excerpt": "Бортников заявил о росте интенсивности атак Киева на объекты ТЭК"
+  },
+  {
+    "title": "Мэр Геленджика рассказал, как город приходит в себя после удара стихии",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:23:03+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/mer-gelendzhika-rasskazal-kak-gorod-prihodit-v-sebia-posle-udara-stihii.html",
+    "excerpt": "В Геленджике продолжает действовать режим локальной ЧС, связанный с последствиями непогоды на прошлой неделе. Как сообщил мэр Геленджика Алексей Богодистов, все службы переведены на усиленный режим работы."
+  },
+  {
+    "title": "Врач Манухина рассказала, как пожилым людям избежать травм зимой",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:23:01+00:00",
+    "link": "https://rg.ru/2026/12/08/vrach-manuhina-rasskazala-kak-pozhilym-liudiam-izbezhat-travm-zimoj.html",
+    "excerpt": "В зимнее время года пожилым людям не следует прекращать прогулки на улице, но важно соблюдать меры безопасности, чтобы не навредить здоровью. Об этом предупредила врач-терапевт Надежда Манухина."
+  },
+  {
+    "title": "Почему стоимость красной икры уверенно приближается к цене черной",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:22:06+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/pochemu-stoimost-krasnoj-ikry-uverenno-priblizhaetsia-k-cene-chernoj.html",
+    "excerpt": "Эксперты компании \"Платформа ОФД\" проанализировали товарные чеки россиян, покупавших ингредиенты: хлеб, сливочное масло и икру. В ходе исследования выяснилось: по сравнению с прошлым годом цена бутерброда с красной икрой выросла почти в два раза."
+  },
+  {
+    "title": "Россиянка с пятью детьми насмерть отравились угарным газом",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:22:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/rossiyanka-s-pyatyu-detmi-nasmert-otravilis-ugarnym-gazom/",
+    "excerpt": "Россиянка с пятью детьми насмерть отравились угарным газом"
+  },
+  {
+    "title": "Артюхов и Мацуев встретились с юными музыкантами Ямала",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:21:53+00:00",
+    "link": "https://ria.ru/20261208/deti-2136915580.html",
+    "excerpt": "Артюхов и Мацуев встретились с юными музыкантами Ямала"
+  },
+  {
+    "title": "Главный балетмейстер \"Кремлевского балета\" Тимофеева стала народной артисткой",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:21:23+00:00",
+    "link": "https://rg.ru/2026/12/08/glavnyj-baletmejster-kremlevskogo-baleta-timofeeva-stala-narodnoj-artistkoj.html",
+    "excerpt": "Звание народной артистки России присвоено главному балетмейстеру театра \"Кремлевский балет\" Александре Тимофеевой. Соответствующий указ за подписью президента страны Владимира Путина размещен на официальном интернет-портале правовой информации."
+  },
+  {
+    "title": "ВС РФ уничтожили более 30 групп ВСУ, пытавшихся добраться до позиций у Харькова",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:21:08+00:00",
+    "link": "https://rg.ru/2026/12/08/komandir-akron-soobshchil-ob-unichtozhenii-svyshe-30-grupp-vsu-pod-harkovom.html",
+    "excerpt": "Артиллеристы 6-й гвардейской общевойсковой армии группировки войск \"Север\" уничтожили более 30 групп военнослужащих украинской армии во время их попыток провести доставку продовольствия на свои позиции в Харьковской области, рассказал в интервью…"
+  },
+  {
+    "title": "Каллас призвала убеждать европейцев в серьезности угрозы со стороны России",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:20:45+00:00",
+    "link": "https://ria.ru/20261208/evropa-2136914873.html",
+    "excerpt": "Каллас призвала убеждать европейцев в серьезности угрозы со стороны России"
+  },
+  {
+    "title": "В Сарове завели дело после нападения бешеной собаки на 31 человека",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:20:42+00:00",
+    "link": "https://ria.ru/20261208/sarov-2136915400.html",
+    "excerpt": "В Сарове завели дело после нападения бешеной собаки на 31 человека"
+  },
+  {
+    "title": "В Индии подтвердили две смерти от вируса Нипах",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:20:36+00:00",
+    "link": "https://ria.ru/20261208/indija-2136915227.html",
+    "excerpt": "В Индии подтвердили две смерти от вируса Нипах"
+  },
+  {
+    "title": "Бортников обвинил украинские спецслужбы в вербовке молодежи",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:20:27+00:00",
+    "link": "https://ria.ru/20261208/verbovka-2136915073.html",
+    "excerpt": "Бортников обвинил украинские спецслужбы в вербовке молодежи"
+  },
+  {
+    "title": "В Саратове открыли мемориал погибшим авиастроителям",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:18:01+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-pfo/v-saratove-otkryli-memorial-pogibshim-aviastroiteliam.html",
+    "excerpt": "В Саратове состоялось открытие мемориального комплекса работникам Саратовского авиационного завода, погибшим в Великую Отечественную войну."
+  },
+  {
+    "title": "В Башкирии подняли плату за посещение природных парков",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:17:08+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-pfo/v-bashkirii-podniali-platu-za-poseshchenie-prirodnyh-parkov.html",
+    "excerpt": "В Башкирии увеличили стоимость посещения особо охраняемых природных территорий (ООПТ) республиканского значения. Премьер-министр региона Александр Шельдяев подписал соответствующее распоряжение."
+  },
+  {
+    "title": "Мэр Ессентуков вернул чиновникам машины, конфискованные за плохую уборку снега",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:17:01+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-skfo/mer-essentukov-vernul-chinovnikam-mashiny-konfiskovannye-za-plohuiu-uborku-snega.html",
+    "excerpt": "Глава Ессентуков Владимир Крутников вернул служебные автомобили городским чиновникам. Ранее он запретил им перемещаться на служебных авто из-за неубранных от снега улиц."
+  },
+  {
+    "title": "В России назвали вероятную причину визита американского правительственного самолета",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:16:11+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-nazvali-veroyatnuyu-prichinu-vizita-amerikanskogo-pravitelstvennogo-samoleta/",
+    "excerpt": "В России назвали вероятную причину визита американского правительственного самолета"
+  },
+  {
+    "title": "Автогиганта обвинили в умышленном сокрытии крайне опасной неисправности в машинах",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:16:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/avtogigant-obvinili-v-umyshlennom-sokrytii-krayne-opasnoy-neispravnosti-v-mashinah/",
+    "excerpt": "Автогиганта обвинили в умышленном сокрытии крайне опасной неисправности в машинах"
+  },
+  {
+    "title": "Полковник раскрыл последствия операции ВС России в украинском тылу",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:15:39+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/polkovnik-raskryl-posledstviya-operatsii-vs-rossii-v-ukrainskom-tylu/",
+    "excerpt": "Полковник раскрыл последствия операции ВС России в украинском тылу"
+  },
+  {
+    "title": "Скворцова назвала сроки регистрации вакцины от менингококка для взрослых",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:15:29+00:00",
+    "link": "https://ria.ru/20261208/vaktsina-2136914046.html",
+    "excerpt": "Скворцова назвала сроки регистрации вакцины от менингококка для взрослых"
+  },
+  {
+    "title": "Стало известно о секретном поручении Пашиняна после возвращения из России",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:15:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/stalo-izvestno-o-sekretnom-poruchenii-pashinyana-posle-vozvrascheniya-iz-rossii/",
+    "excerpt": "Стало известно о секретном поручении Пашиняна после возвращения из России"
+  },
+  {
+    "title": "ВС России поразили объекты энерго-транспортной инфраструктуры ВСУ",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:14:04+00:00",
+    "link": "https://ria.ru/20261208/vs-2136913468.html",
+    "excerpt": "ВС России поразили объекты энерго-транспортной инфраструктуры ВСУ"
+  },
+  {
+    "title": "Проект о регулировании движения беспилотных автомобилей рекомендован к принятию",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:14:01+00:00",
+    "link": "https://rg.ru/2026/12/08/proekt-o-regulirovanii-dvizheniia-bespilotnyh-avtomobilej-rekomendovan-k-priniatiiu.html",
+    "excerpt": "В России установят постоянное нормативное регулирование эксплуатации беспилотного транспорта. Такой законопроект получил рекомендацию к первому чтению от комитета Госдумы по цифровому развитию и искусственному интеллекту. Так, автобеспилотники…"
+  },
+  {
+    "title": "Названо число предотвращенных в России терактов",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:14:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/nazvano-chislo-predotvraschennyh-v-rossii-teraktov/",
+    "excerpt": "Названо число предотвращенных в России терактов"
+  },
+  {
+    "title": "Как развиваются и сколько зарабатывают опорные вузы",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:13:44+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/kak-razvivaiutsia-i-skolko-zarabatyvaiut-opornye-vuzy.html",
+    "excerpt": "Опорные университеты сегодня восполняют кадровый дефицит и запускают технологии для реального сектора. Но путь к этому был непростым: чтобы получить федеральное финансирование, вузам пришлось объединяться, менять устоявшиеся структуры и доказывать…"
+  },
+  {
+    "title": "В Якутске заработал мусороперерабатывающий комплекс на 150 тонн мусора в год",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:13:00+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-dfo/v-iakutske-zarabotal-musoropererabatyvaiushchij-kompleks-na-150-tonn-musora-v-god.html",
+    "excerpt": "Сегодня в Якутске на Вилюйском тракте заработал новый мусоросортировочный комплекс, сообщает пресс-служба главы и правительства региона."
+  },
+  {
+    "title": "На Украине заметили 60-летний Saurer 2DM",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:12:21+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/na-ukraine-zametili-60-letniy-saurer-2dm/",
+    "excerpt": "На Украине заметили 60-летний Saurer 2DM"
+  },
+  {
+    "title": "Светлана Дружинина удостоена ордена \"За заслуги перед Отечеством\"",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:12:13+00:00",
+    "link": "https://rg.ru/2026/12/08/svetlana-druzhinina-udostoena-ordena-za-zaslugi-pered-otechestvom.html",
+    "excerpt": "Режиссер Светлана Дружинина награждена орденом \"За заслуги перед Отечеством\" IV степени. Соответствующий указ подписал президент РФ Владимир Путин, документ опубликован на портале правовой информации."
+  },
+  {
+    "title": "Дрозденко подвел итоги 325-й прямой линии, которую он провел в регионе",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:11:38+00:00",
+    "link": "https://ria.ru/20261208/pryamaya-liniya-2136912930.html",
+    "excerpt": "Дрозденко подвел итоги 325-й прямой линии, которую он провел в регионе"
+  },
+  {
+    "title": "The hidden and deadly obstacle to Syria's recovery",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:11:21+00:00",
+    "link": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery",
+    "excerpt": "Two years after Assad’s fall, Syria’s future is taking shape. In Europe, reconstruction is associated with cranes, concrete and investment conferences. In post-war countries such as Syria, however, it begins with mine clearance, writes Major General…"
+  },
+  {
+    "title": "Школа в Кузбассе получила знамя с портретом первого директора-фронтовика",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:10:34+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-sibfo/shkola-v-kuzbasse-poluchila-znamia-s-portretom-pervogo-direktora-frontovika.html",
+    "excerpt": "У Падунской средней общеобразовательной школы Промышленновского муниципального округа Кузбасса теперь есть знамя ее первого директора. На алом шелковом полотнище - портрет Дмитрия Ивановича Мостовщикова, Заслуженного учителя РСФСР, и дата - 1954…"
+  },
+  {
+    "title": "Продукция омских нефтепереработчиков вошла в рейтинг \"100 лучших товаров России\"",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:10:09+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-sibfo/produkciia-omskih-neftepererabotchikov-voshla-v-rejting-100-luchshih-tovarov-rossii.html",
+    "excerpt": "Продукция \"Газпром нефти\" вошла в престижный рейтинг \"100 лучших товаров России\" 2026 года. Наград удостоены автомобильные масла, авиационное, судовое и дизельное топливо, бензин и битумные материалы."
+  },
+  {
+    "title": "Скворцова рассказала о действии вакцины \"Онкопепт\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:09:24+00:00",
+    "link": "https://ria.ru/20261208/onkopept-2136912622.html",
+    "excerpt": "Скворцова рассказала о действии вакцины \"Онкопепт\""
+  },
+  {
+    "title": "Жуков: бюджет Свердловской области на 2027 год получился сбалансированным",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:09:08+00:00",
+    "link": "https://ria.ru/20261208/zhukov-2136912473.html",
+    "excerpt": "Жуков: бюджет Свердловской области на 2027 год получился сбалансированным"
+  },
+  {
+    "title": "Срок иностранных водительских прав скорректируют для живущих за рубежом россиян",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:08:52+00:00",
+    "link": "https://rg.ru/2026/12/08/srok-inostrannyh-voditelskih-prav-skorrektiruiut-dlia-zhivushchih-za-rubezhom-rossiian.html",
+    "excerpt": "В России уточнят срок действия иностранных водительских удостоверений у постоянно проживающих за рубежом россиян. Законопроект об этом рекомендовал принять в первом чтении Комитет Госдумы по транспорту и развитию транспортной инфраструктуры."
+  },
+  {
+    "title": "КХЛ запустила медиарейтинг игроков с фондом выплат в 50 миллионов рублей",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:08:10+00:00",
+    "link": "https://ria.ru/20261208/kkhl-2136912342.html",
+    "excerpt": "КХЛ запустила медиарейтинг игроков с фондом выплат в 50 миллионов рублей"
+  },
+  {
+    "title": "Раскрыты цели ударов ВС России на Украине",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:08:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/raskryty-tseli-udarov-vs-rossii-na-ukraine/",
+    "excerpt": "Раскрыты цели ударов ВС России на Украине"
+  },
+  {
+    "title": "Скворцова рассказала о российском препарате \"МИР 19\" для лечения COVID-19",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:07:40+00:00",
+    "link": "https://ria.ru/20261208/lechenie-2136911871.html",
+    "excerpt": "Скворцова рассказала о российском препарате \"МИР 19\" для лечения COVID-19"
+  },
+  {
+    "title": "Названы города-миллионники РФ, где в ноябре сильнее всего подорожала первичка",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:07:39+00:00",
+    "link": "https://rg.ru/2026/12/08/nazvany-goroda-millionniki-rf-gde-v-noiabre-silnee-vsego-podorozhala-pervichka.html",
+    "excerpt": "Казань, Ростов-на-Дону и Волгоград возглавили рейтинг мегаполисов России с наиболее подорожавшими в ноябре новостройками, сообщает \"РБК Недвижимость\" со ссылкой на подсчеты аналитиков компании \"НДВ Супермаркет Недвижимости\"."
+  },
+  {
+    "title": "Распространилась мода на чай из огромных стаканов высотой полметра",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:07:23+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/pit-iz-ogromnyh-stakanov-vysotoy-polmetra-voshlo-v-modu/",
+    "excerpt": "Распространилась мода на чай из огромных стаканов высотой полметра"
+  },
+  {
+    "title": "РЭЦ 10 декабря проведет конференцию EXPORT ONLINE’26",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:06:39+00:00",
+    "link": "https://ria.ru/20261208/konferentsiya-2136911604.html",
+    "excerpt": "РЭЦ 10 декабря проведет конференцию EXPORT ONLINE’26"
+  },
+  {
+    "title": "Скворцова рассказала о введении \"Аллергарды\" в гражданский оборот",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:05:38+00:00",
+    "link": "https://ria.ru/20261208/skvortsova-2136911127.html",
+    "excerpt": "Скворцова рассказала о введении \"Аллергарды\" в гражданский оборот"
+  },
+  {
+    "title": "В Москве открыли мемориальную доску экс-министру обороны Сергею Иванову",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:05:34+00:00",
+    "link": "https://ria.ru/20261208/ivanov-2136911220.html",
+    "excerpt": "В Москве открыли мемориальную доску экс-министру обороны Сергею Иванову"
+  },
+  {
+    "title": "Уехавшая из России актриса призвала к отмене обвиненных в насилии артистов",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:05:17+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/uehavshaya-iz-rossii-aktrisa-prizvala-k-otmene-obvinennyh-v-nasilii-artistov/",
+    "excerpt": "Уехавшая из России актриса призвала к отмене обвиненных в насилии артистов"
+  },
+  {
+    "title": "\"Аллергарда\" доказала превосходство по эффективности над всеми аналогами",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:04:56+00:00",
+    "link": "https://ria.ru/20261208/allergarda-2136911005.html",
+    "excerpt": "\"Аллергарда\" доказала превосходство по эффективности над всеми аналогами"
+  },
+  {
+    "title": "Начались продажи Lada Iskra с новым мотором: сколько стоит автомобиль",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:04:47+00:00",
+    "link": "https://rg.ru/2026/12/08/nachalis-prodazhi-lada-iskra-s-novym-motorom-skolko-stoit-avtomobil.html",
+    "excerpt": "АвтоВАЗ обновил Lada Iskra. Теперь на все три типа кузова модели - седан, универсал и универсал \"Кросс\" - устанавливается 16-клапанный двигатель 1,6 литра нового поколения."
+  },
+  {
+    "title": "Жителя Приангарья осудили за смерть брата во время приступа эпилепсии",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:04:31+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-sibfo/zhitelia-priangaria-osudili-za-smert-brata-vo-vremia-pristupa-epilepsii.html",
+    "excerpt": "Суд вынес приговор по уголовному делу жителя Иркутской области, которого обвинили в гибели его брата. Согласно формулировке УК РФ, речь идет о \"причинении смерти по неосторожности\"."
+  },
+  {
+    "title": "В Севастополе изменили правила выплат за поврежденное жилье",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:04:29+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/v-sevastopole-izmenili-pravila-vyplat-za-povrezhdennoe-zhile.html",
+    "excerpt": "В Севастополе изменили подход к выплатам за жилье, поврежденное при атаках ВСУ. Теперь размер компенсации будет зависеть от рыночной стоимости квадратного метра. Жители, получившие помощь ранее, смогут рассчитывать на пересмотр суммы."
+  },
+  {
+    "title": "ВСУ пытались ударить по России реактивными снарядами",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:04:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/vsu-pytalis-udarit-po-rossii-reaktivnymi-snaryadami/",
+    "excerpt": "ВСУ пытались ударить по России реактивными снарядами"
+  },
+  {
+    "title": "Россиянин не выжил при падении с 24-го этажа отеля в Таиланде",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:03:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/rossiyanin-ne-vyzhil-pri-padenii-s-24-go-etazha-otelya-v-tailande/",
+    "excerpt": "Россиянин не выжил при падении с 24-го этажа отеля в Таиланде"
+  },
+  {
+    "title": "Зеленский рассказал о жестком ответе НАТО на его просьбы",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:03:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/zelenskiy-rasskazal-o-zhestkom-otvete-nato-na-ego-prosby/",
+    "excerpt": "Зеленский рассказал о жестком ответе НАТО на его просьбы"
+  },
+  {
+    "title": "Запад использует все средства для сохранения своей гегемонии, заявил Грушко",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:02:30+00:00",
+    "link": "https://ria.ru/20261208/zapad-2136909601.html",
+    "excerpt": "Запад использует все средства для сохранения своей гегемонии, заявил Грушко"
+  },
+  {
+    "title": "Один из лучших футболистов мира вновь снялся полуголым в рекламе",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:02:24+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/odin-iz-luchshih-futbolistov-mira-vnov-snyalsya-polugolym-v-reklame/",
+    "excerpt": "Один из лучших футболистов мира вновь снялся полуголым в рекламе"
+  },
+  {
+    "title": "Покупать авто сейчас или подождать: что будет с утильсбором в 2027 году",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:02:05+00:00",
+    "link": "https://rg.ru/2026/12/08/pokupat-avto-sejchas-ili-podozhdat-chto-budet-s-utilsborom-v-2027-godu.html",
+    "excerpt": "В преддверии январской индексации утильсбора автомобили могут подорожать уже в декабре. Главный вопрос остается прежним: стоит ли покупать машину сейчас или лучше подождать."
+  },
+  {
+    "title": "Portuguese police foil plot to smuggle three tonnes of cocaine in ambulances",
+    "source": "euronews.com",
+    "time": "2026-12-08T09:01:59+00:00",
+    "link": "https://www.euronews.com/2026/12/08/portuguese-police-foil-plot-to-smuggle-three-tonnes-of-cocaine-in-ambulances",
+    "excerpt": "The suspected traffickers allegedly lined dirt tracks with surveillance cameras to find out whether they were being watched."
+  },
+  {
+    "title": "В России обвинили британскую разведку в запугивании жителей Калининграда",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:01:21+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-obvinili-britanskuyu-razvedku-v-zapugivanii-zhiteley-kaliningrada/",
+    "excerpt": "В России обвинили британскую разведку в запугивании жителей Калининграда"
+  },
+  {
+    "title": "Почти 30 человек проходят лечение вакциной от рака толстой кишки \"Онкопепт\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:01:20+00:00",
+    "link": "https://ria.ru/20261208/vaktsina-2136908936.html",
+    "excerpt": "Почти 30 человек проходят лечение вакциной от рака толстой кишки \"Онкопепт\""
+  },
+  {
+    "title": "Мишустин обсудил с главой Россельхознадзора меры защиты от небезопасных товаров",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:01:09+00:00",
+    "link": "https://rg.ru/2026/12/08/mishustin-obsudil-s-glavoj-rosselhoznadzora-mery-zashchity-ot-nebezopasnyh-tovarov.html",
+    "excerpt": "Премьер-министр Михаил Мишустин провел рабочую встречу с руководителем Федеральной службы по ветеринарному и фитосанитарному надзору (Россельхознадзор) Сергеем Данквертом. Ведомство отвечает за земельный и ветеринарный надзор, контроль в сфере…"
+  },
+  {
+    "title": "В Москве проходит Общее собрание РАН. Главные новости",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:01:01+00:00",
+    "link": "https://rg.ru/2026/12/08/v-moskve-prohodit-obshchee-sobranie-ran-glavnye-novosti.html",
+    "excerpt": "Устоявшийся ритуал в день открытия Общего собрания РАН сегодня был изменен. Не сказать, чтобы нарушен, а именно изменен, повернут вектором из прошлого в будущее и нацелен на решение практических задач в настоящем."
+  },
+  {
+    "title": "Щербаков извинился за вызвавшую скандал шутку о девятилетней девочке",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:01:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/scherbakov-izvinilsya-za-vyzvavshuyu-skandal-shutku-o-devyatiletney-devochke/",
+    "excerpt": "Щербаков извинился за вызвавшую скандал шутку о девятилетней девочке"
+  },
+  {
+    "title": "Скворцова рассказала об эффективности вакцины от глиобластомы",
+    "source": "ria.ru",
+    "time": "2026-12-08T09:00:49+00:00",
+    "link": "https://ria.ru/20261208/vaktsina-2136908603.html",
+    "excerpt": "Скворцова рассказала об эффективности вакцины от глиобластомы"
+  },
+  {
+    "title": "Найдены следы самого древнего путешествия людей в компании животных",
+    "source": "rg.ru",
+    "time": "2026-12-08T09:00:44+00:00",
+    "link": "https://rodina-history.ru/2026/12/08/najdeny-sledy-samogo-drevnego-puteshestviia-liudej-v-kompanii-zhivotnyh.html",
+    "excerpt": "Археологи обнаружили на индонезийском острове Фордата сотни костей двух сумчатых - валлаби и филандера, некрупных родственников кенгуру. Ученые предполагают, что животных доставили сюда люди."
+  },
+  {
+    "title": "В России допустили вынужденные удары по Европе",
+    "source": "lenta.ru",
+    "time": "2026-12-08T09:00:27+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-dopustili-vynuzhdennye-udary-po-evrope/",
+    "excerpt": "В России допустили вынужденные удары по Европе"
+  },
+  {
+    "title": "ПВО сбила 539 украинских беспилотников за сутки",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:59:56+00:00",
+    "link": "https://ria.ru/20261208/pvo-2136908458.html",
+    "excerpt": "ПВО сбила 539 украинских беспилотников за сутки"
+  },
+  {
+    "title": "Снегопад и мороз оставили тысячи жителей Махачкалы без света и тепла",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:59:32+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-skfo/snegopad-i-moroz-ostavili-tysiachi-zhitelej-mahachkaly-bez-sveta-i-tepla.html",
+    "excerpt": "В Дагестане несколько дней держится непривычная для этого времени года погода. Морозы и снегопад принесли немалые проблемы дорожным службам и коммунальщикам."
+  },
+  {
+    "title": "Раскрыта опасность работающего ночью обогревателя",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:59:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/heater-danger/",
+    "excerpt": "Раскрыта опасность работающего ночью обогревателя"
+  },
+  {
+    "title": "Пашинян назвал самое важное событие во внешней политике Армении",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:59:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/pashinyan-nazval-samoe-vazhnoe-sobytie-vo-vneshney-politike-armenii/",
+    "excerpt": "Пашинян назвал самое важное событие во внешней политике Армении"
+  },
+  {
+    "title": "ВСУ за сутки потеряли более 20 военных в зоне действий \"Днепра\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:58:27+00:00",
+    "link": "https://ria.ru/20261208/dnepr-2136907993.html",
+    "excerpt": "ВСУ за сутки потеряли более 20 военных в зоне действий \"Днепра\""
+  },
+  {
+    "title": "Глава Ростова рассказал, какие дороги отремонтируют в 2027 году",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:58:12+00:00",
+    "link": "https://ria.ru/20261208/skryabin-2136907583.html",
+    "excerpt": "Глава Ростова рассказал, какие дороги отремонтируют в 2027 году"
+  },
+  {
+    "title": "В России сделали заявление о сценарии раздела Украины по Днепру",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:58:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-sdelali-zayavlenie-o-stsenarii-razdela-ukrainy-po-dnepru/",
+    "excerpt": "В России сделали заявление о сценарии раздела Украины по Днепру"
+  },
+  {
+    "title": "ВСУ за сутки потеряли более 340 боевиков в зоне действий \"Центра\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:57:40+00:00",
+    "link": "https://ria.ru/20261208/svo-2136907471.html",
+    "excerpt": "ВСУ за сутки потеряли более 340 боевиков в зоне действий \"Центра\""
+  },
+  {
+    "title": "Минобороны рассказало о потерях ВСУ в зоне действий \"Юга\" за сутки",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:57:23+00:00",
+    "link": "https://ria.ru/20261208/yug-2136907387.html",
+    "excerpt": "Минобороны рассказало о потерях ВСУ в зоне действий \"Юга\" за сутки"
+  },
+  {
+    "title": "ВСУ за сутки потеряли до 185 военных в зоне действий \"Востока\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:57:00+00:00",
+    "link": "https://ria.ru/20261208/vostok-2136907212.html",
+    "excerpt": "ВСУ за сутки потеряли до 185 военных в зоне действий \"Востока\""
+  },
+  {
+    "title": "Появились детали задержания с ядом бывшего полковника МВД России",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:57:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/otravivshaya-podrugu-eks-sotrudnitsa-mvd-vypila-yad-v-moment-zaderzhaniya/",
+    "excerpt": "Появились детали задержания с ядом бывшего полковника МВД России"
+  },
+  {
+    "title": "Названы главные покупатели российских сыров и творога",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:57:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/nazvany-glavnye-pokupateli-rossiyskih-syrov-i-tvoroga/",
+    "excerpt": "Названы главные покупатели российских сыров и творога"
+  },
+  {
+    "title": "В Костромской области автобус столкнулся с легковушкой, есть погибшие",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:56:41+00:00",
+    "link": "https://ria.ru/20261208/dtp-2136906996.html",
+    "excerpt": "В Костромской области автобус столкнулся с легковушкой, есть погибшие"
+  },
+  {
+    "title": "ВСУ за сутки потеряли до 150 военных в зоне действий \"Севера\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:56:35+00:00",
+    "link": "https://ria.ru/20261208/svo-2136906893.html",
+    "excerpt": "ВСУ за сутки потеряли до 150 военных в зоне действий \"Севера\""
+  },
+  {
+    "title": "Бойцы \"Запада\" улучшили положение в зоне СВО",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:56:21+00:00",
+    "link": "https://ria.ru/20261208/zapad-2136906807.html",
+    "excerpt": "Бойцы \"Запада\" улучшили положение в зоне СВО"
+  },
+  {
+    "title": "В России с начала года предотвратили 376 террористических преступлений",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:55:58+00:00",
+    "link": "https://ria.ru/20261208/terakt-2136906703.html",
+    "excerpt": "В России с начала года предотвратили 376 террористических преступлений"
+  },
+  {
+    "title": "Watch: NASA unveils first images from its new Roman Space Telescope",
+    "source": "euronews.com",
+    "time": "2026-12-08T08:55:33+00:00",
+    "link": "https://www.euronews.com/video/2026/12/08/watch-nasa-unveils-first-images-from-its-new-roman-space-telescope",
+    "excerpt": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope, offering extraordinary views of star-forming regions, distant galaxies and the centre of the Milky Way."
+  },
+  {
+    "title": "Во сколько Волгограду обойдется празднование Нового года",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:55:18+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/vo-skolko-volgogradu-obojdetsia-prazdnovanie-novogo-goda.html",
+    "excerpt": "Улицы городов России уже начали украшать к Новому году. Ближайшие полтора месяца в общественных местах будут сиять гирлянды, поблескивать мишура и елочные игрушки. Мы обратились к площадке электронных торгов и подсчитали, сколько в этом году в…"
+  },
+  {
+    "title": "Тюменцы стали чемпионами Международного фестиваля \"Мир пряника\"",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:55:18+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-urfo/tiumency-stali-chempionami-mezhdunarodnogo-festivalia-mir-prianika.html",
+    "excerpt": "Тюменские мастера Ольга Векшина и Светлана Мишарина стали чемпионами на XI Международном фестивале «Мир пряника» в Санкт-Петербурге. Ольга представила пряник «Северное сияние», а Светлана — «Тюмень купеческая и мастеровая»."
+  },
+  {
+    "title": "Лукашенко заявил о готовности страны укреплять глобальное водное сотрудничество",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:55:10+00:00",
+    "link": "https://rg.ru/2026/12/08/lukashenko-zaiavil-o-gotovnosti-strany-ukrepliat-globalnoe-vodnoe-sotrudnichestvo.html",
+    "excerpt": "Белорусская сторона открыта для конструктивного диалога на всех международных площадках и \"готова содействовать укреплению глобального водного сотрудничества\". Позицию своей страны Президент Александр Лукашенко озвучил 8 декабря, выступая на…"
+  },
+  {
+    "title": "В Ханое построят 86-этажную башню Trump Tower",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:55:06+00:00",
+    "link": "https://rg.ru/2026/12/08/v-hanoe-postroiat-86-etazhnuiu-bashniu-trump-tower.html",
+    "excerpt": "Власти столицы Вьетнама обнародовали планы строительства 86-этажного небоскреба Trump Tower, связанного с семейным бизнесом президента США Дональда Трампа. Как сообщили вьетнамские СМИ, стоимость проекта оценивается примерно в 920 млн долларов."
+  },
+  {
+    "title": "Спецборт Минюста США прилетел в Санкт-Петербург",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:55:02+00:00",
+    "link": "https://rg.ru/2026/12/08/specbort-miniusta-ssha-priletel-v-sankt-peterburg.html",
+    "excerpt": "Спецсамолет, принадлежащий министерству юстиции США, приземлился в Санкт-Петербурге. Об этом сообщил ТАСС источник в авиадиспетчерских службах."
+  },
+  {
+    "title": "Верховный суд защитит право граждан на банкротство при отказе управляющих",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:54:59+00:00",
+    "link": "https://ria.ru/20261208/bankrotstvo-2136906275.html",
+    "excerpt": "Верховный суд защитит право граждан на банкротство при отказе управляющих"
+  },
+  {
+    "title": "В Ленинградской области мошенники обманули пенсионера на 2 млн рублей",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:54:51+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-szfo/v-leningradskoj-oblasti-moshenniki-obmanuli-pensionera-na-2-mln-rublej.html",
+    "excerpt": "Пенсионер, житель города Кировска Ленинградской области, лишился почти 2 миллионов рублей, поверив телефонным мошенникам. По горячим следам оперативникам удалось вычислить местонахождение оборудования, с помощью которого делались звонки, и перекрыть…"
+  },
+  {
+    "title": "Зарубежные активы не помешают завершить дело о банкротстве, пояснил ВС",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:54:11+00:00",
+    "link": "https://ria.ru/20261208/sud-2136906108.html",
+    "excerpt": "Зарубежные активы не помешают завершить дело о банкротстве, пояснил ВС"
+  },
+  {
+    "title": "Охлобыстин прокомментировал оскорбление ребенка на красной дорожке",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:53:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/ohlobystin-prokommentiroval-oskorblenie-rebenka-na-krasnoy-dorozhke/",
+    "excerpt": "Охлобыстин прокомментировал оскорбление ребенка на красной дорожке"
+  },
+  {
+    "title": "В российском регионе задержали подозреваемого в жестоком избиении женщины",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:53:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossiyskom-regione-zaderzhali-podozrevaemogo-v-zhestokom-izbienii-zhenschiny/",
+    "excerpt": "В российском регионе задержали подозреваемого в жестоком избиении женщины"
+  },
+  {
+    "title": "Россияне стали реже оформлять некоторые кредиты",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:53:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/rossiyane-stali-rezhe-oformlyat-nekotorye-kredity/",
+    "excerpt": "Россияне стали реже оформлять некоторые кредиты"
+  },
+  {
+    "title": "French police arrest six teenagers in Kylian Mbappe kidnap plot investigation",
+    "source": "euronews.com",
+    "time": "2026-12-08T08:52:33+00:00",
+    "link": "https://www.euronews.com/2026/12/08/french-police-arrest-six-teenagers-in-kylian-mbappe-kidnap-plot-investigation",
+    "excerpt": "An 18-year-old inmate is suspected of using Snapchat to direct home invasions from his cell, where two phones containing 26 addresses were found."
+  },
+  {
+    "title": "\"Медиалогия\" назвала самые упоминаемые слова в соцсетях в 2026 году",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:52:29+00:00",
+    "link": "https://ria.ru/20261208/slova-2136905731.html",
+    "excerpt": "\"Медиалогия\" назвала самые упоминаемые слова в соцсетях в 2026 году"
+  },
+  {
+    "title": "В городах-миллионниках РФ сокращается число магазинов кожи и меха",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:52:09+00:00",
+    "link": "https://rg.ru/2026/12/08/v-gorodah-millionnikah-rf-sokrashchaetsia-chislo-magazinov-kozhi-i-meha.html",
+    "excerpt": "Число магазинов кожи и меха в городах-миллионниках РФ снизилось за год на девять процентов и на конец ноября составило почти 1,1 тысячи точек. Об этом пишет РИА Недвижимость со ссылкой на подсчеты геосервиса \"2ГИС\"."
+  },
+  {
+    "title": "Экс-топ-менеджер осталась на свободе после хищения из бюджета России сотни миллионов",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:52:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/eks-top-menedzher/",
+    "excerpt": "Экс-топ-менеджер осталась на свободе после хищения из бюджета России сотни миллионов"
+  },
+  {
+    "title": "Опрос: мэр Канн может обойти Ле Пен во втором туре президентских выборов",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:51:38+00:00",
+    "link": "https://ria.ru/20261208/vybory-2136905488.html",
+    "excerpt": "Опрос: мэр Канн может обойти Ле Пен во втором туре президентских выборов"
+  },
+  {
+    "title": "ОДК испытала новый двигатель для Як-130М - он совместим с беспилотниками",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:51:09+00:00",
+    "link": "https://rg.ru/2026/12/08/odk-ispytala-novyj-dvigatel-dlia-iak-130m-on-sovmestim-s-bespilotnikami.html",
+    "excerpt": "На авиасалона Airshow China 2026 Объединенная двигателестроительная корпорация представила полноразмерный макет новой силовой установки СМ-100 для учебно-боевого самолета Як-130М. Двигатель может устанавливаться также на китайскую \"летающую парту\"…"
+  },
+  {
+    "title": "СК показал момент поджога служебной машины у отделения полиции в Брянске",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:51:03+00:00",
+    "link": "https://ria.ru/20261208/podzhog-2136905285.html",
+    "excerpt": "СК показал момент поджога служебной машины у отделения полиции в Брянске"
+  },
+  {
+    "title": "В Димитровград доставили силовой агрегат для атомного реактора",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:50:51+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-pfo/v-dimitrovgrad-dostavili-silovoj-agregat-dlia-atomnogo-reaktora.html",
+    "excerpt": "На строительную площадку многоцелевого исследовательского реактора на быстрых нейтронах (МБИР) в Государственном научном центре - Научно-исследовательском институте атомных реакторов (НИИАР) в Димитровграде доставили и приняли уникальную паровую…"
+  },
+  {
+    "title": "В Екатеринбурге завели уголовное дело после ДТП с автобусом и ГАЗелью",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:50:29+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-urfo/v-ekaterinburge-zaveli-ugolovnoe-delo-posle-dtp-s-avtobusom-i-gazeliu.html",
+    "excerpt": "На перекрестке улиц Бардина и Громова в Екатеринбурге произошло ДТП с автобусом. Возбуждено уголовное дело, пострадавшие находятся в больнице."
+  },
+  {
+    "title": "Губернатор Ставрополья предложил жителям высказаться о запрете вейпов",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:50:24+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-skfo/gubernator-stavropolia-predlozhil-zhiteliam-vyskazatsia-o-zaprete-vejpov.html",
+    "excerpt": "Губернатор Ставропольского края Владимир Владимиров предложил жителям региона высказать свое мнение о запрете продажи вейпов. Опрос можно пройти на Госуслугах."
+  },
+  {
+    "title": "Правительственный самолет США дважды тайно прилетал в Россию. Зачем борт пересекал границу и почему его визит встревожил Украину?",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:50:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/long-pravitelstvennyy-samolet-ssha-dvazhdy-tayno-priletal-v-rossiyu-zachem-bort-peresekal-granitsu-i-pochemu-ego-vizit-vstrevozhil-ukrainu/",
+    "excerpt": "Правительственный самолет США дважды тайно прилетал в Россию. Зачем борт пересекал границу и почему его визит встревожил Украину?"
+  },
+  {
+    "title": "Пресс-конференция председателя Комитета ГД РФ Нины Останиной",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:49:20+00:00",
+    "link": "https://ria.ru/20261208/ostanina-2136905106.html",
+    "excerpt": "Пресс-конференция председателя Комитета ГД РФ Нины Останиной"
+  },
+  {
+    "title": "Львиная доля всех бюджетных расходов будущих лет пойдет на социалку",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:49:18+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/lvinaia-dolia-vseh-biudzhetnyh-rashodov-budushchih-let-pojdet-na-socialku.html",
+    "excerpt": "В ЮФО принимают бюджеты на следующий год и на плановый период до 2029-го включительно. Где-то финансовый документ уже утвердили в окончательном чтении, где-то это произойдет на днях. Но общая картина вырисовывается."
+  },
+  {
+    "title": "В Ульяновской области до конца года завершат три проекта",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:49:02+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-pfo/v-ulianovskoj-oblasti-do-konca-goda-zavershat-tri-proekta.html",
+    "excerpt": "В Ульяновской области до конца декабря планируют завершить реализацию сразу трех инвестиционных проектов в автомобильной промышленности и химическом машиностроении. Совокупный объем вложений в эти площадки превышает 2,2 миллиарда рублей, а запуск…"
+  },
+  {
+    "title": "No majority for far-right AfD candidate Ulrich Siegmund in first round of German state vote",
+    "source": "euronews.com",
+    "time": "2026-12-08T08:48:08+00:00",
+    "link": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
+    "excerpt": "Three months after the Alternative for Germany won a state election there, but narrowly missed out on an absolute majority, Siegmund is hoping to win over MPs from other parties to propel him into office."
+  },
+  {
+    "title": "В Москве двухлетний мальчик упал с третьего этажа в ТЦ",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:47:29+00:00",
+    "link": "https://ria.ru/20261208/rebenok-2136904642.html",
+    "excerpt": "В Москве двухлетний мальчик упал с третьего этажа в ТЦ"
+  },
+  {
+    "title": "WSJ назвала три вида помощи Украине, которая остановится в случае шатдауна в США",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:47:04+00:00",
+    "link": "https://rg.ru/2026/12/08/wsj-ssha-mogut-polnostiu-prekratit-podderzhku-ukrainy-v-sluchae-shatdauna.html",
+    "excerpt": "Администрация президента США Дональда Трампа полностью прекратит поддержку Украины, включая поставки боеприпасов и обмен разведывательной информацией, в случае приостановки работы американского правительства, пишет Wall Street Journal (WSJ),…"
+  },
+  {
+    "title": "В Казани на 60 суток закрыли семейную школу, где у детей завелись вши",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:46:31+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-pfo/v-kazani-na-60-sutok-zakryli-semejnuiu-shkolu-gde-u-detej-zavelis-vshi.html",
+    "excerpt": "В Казани на 60 суток приостановили деятельность семейной школы из-за случаев педикулеза."
+  },
+  {
+    "title": "\"Росатом\" полностью изготовил ядерное топливо для ледокола \"Россия\"",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:45:45+00:00",
+    "link": "https://ria.ru/20261208/toplivo-2136903676.html",
+    "excerpt": "\"Росатом\" полностью изготовил ядерное топливо для ледокола \"Россия\""
+  },
+  {
+    "title": "В Саксонии-Анхальт начались протесты против избрания кандидата от АдГ",
+    "source": "ria.ru",
+    "time": "2026-12-08T08:45:11+00:00",
+    "link": "https://ria.ru/20261208/magdeburg-2136903501.html",
+    "excerpt": "В Саксонии-Анхальт начались протесты против избрания кандидата от АдГ"
+  },
+  {
+    "title": "В Минске заявила о себе эра роботической трансплантации",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:44:55+00:00",
+    "link": "https://rg.ru/2026/12/08/v-minske-zaiavila-o-sebe-era-roboticheskoj-transplantacii.html",
+    "excerpt": "Уже семь уникальных операций проведены белорусскими хирургами в научно-практическом центре (МНПЦ) трансплантологии и гематологии по пересадке почки с помощью роботического комплекса."
+  },
+  {
+    "title": "Раскрыты подробности масштабной российской операции в украинском тылу",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:44:12+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/raskryty-podrobnosti-masshtabnoy-rossiyskoy-operatsii-v-ukrainskom-tylu/",
+    "excerpt": "Раскрыты подробности масштабной российской операции в украинском тылу"
+  },
+  {
+    "title": "Почему россияне массово бронируют отели на Новый год в Астрахани",
+    "source": "rg.ru",
+    "time": "2026-12-08T08:44:05+00:00",
+    "link": "https://rg.ru/2026/12/08/reg-ufo/pochemu-rossiiane-massovo-broniruiut-oteli-na-novyj-god-v-astrahani.html",
+    "excerpt": "Новогодние планы россиян в этом году претерпели заметные изменения, рассказали в Российском союзе туриндустрии. Если традиционные даты 28 - 29 декабря по сравнению с прошлым годом пока проседают по бронированию на 20 процентов (многие намерены…"
+  },
+  {
+    "title": "В России описали сценарий начала полномасштабной войны с применением ядерного оружия",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:43:04+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-opisali-stsenariy-nachala-polnomasshtabnoy-voyny-s-primeneniem-yadernogo-oruzhiya/",
+    "excerpt": "В России описали сценарий начала полномасштабной войны с применением ядерного оружия"
+  },
+  {
+    "title": "На Западе назвали единственный путь к долгосрочному миру на Украине",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:43:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/na-zapade-nazvali-edinstvennyy-put-k-dolgosrochnomu-miru-na-ukraine/",
+    "excerpt": "На Западе назвали единственный путь к долгосрочному миру на Украине"
   },
   {
     "title": "Предложения России о гарантиях безопасности остаются в силе, заявил Грушко",
@@ -539,18 +1995,18 @@
     "excerpt": "В Тамбовской области из-за атаки беспилотника сгорел жилой дом"
   },
   {
-    "title": "Отмечен признак подготовки Украиной показательной атаки на территорию Россию",
-    "source": "lenta.ru",
-    "time": "2026-12-08T08:12:06+00:00",
-    "link": "https://lenta.ru/news/2026/12/08/otmechen-priznak-podgotovki-ukrainoy-pokazatelnoy-ataki-na-territoriyu-rossiyu/",
-    "excerpt": "Отмечен признак подготовки Украиной показательной атаки на территорию Россию"
-  },
-  {
     "title": "Почему реагенты \"подъедают\" кузов автомобиля быстрее, чем кажется",
     "source": "rg.ru",
     "time": "2026-12-08T08:12:06+00:00",
     "link": "https://rg.ru/2026/12/08/pochemu-reagenty-podedaiut-kuzov-avtomobilia-bystree-chem-kazhetsia.html",
     "excerpt": "Соль и реагенты, применяемые для борьбы со льдом и снегом, могут серьезно повредить лакокрасочное покрытие и металл кузова. Как защитить машину от этой угрозы и не навредить ей частой мойкой? На этот вопрос ответил технический специалист компании…"
+  },
+  {
+    "title": "Отмечен признак подготовки Украиной показательной атаки на территорию России",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:12:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/otmechen-priznak-podgotovki-ukrainoy-pokazatelnoy-ataki-na-territoriyu-rossiyu/",
+    "excerpt": "Отмечен признак подготовки Украиной показательной атаки на территорию России"
   },
   {
     "title": "Юрист оценила сроки рассмотрения иска Большунова в CAS",
@@ -574,18 +2030,18 @@
     "excerpt": "Над Брянской областью уничтожили два украинских беспилотника за сутки"
   },
   {
-    "title": "Кержаков согласован на пост главы спорткомитета Ленобласти",
-    "source": "lenta.ru",
-    "time": "2026-12-08T08:11:16+00:00",
-    "link": "https://lenta.ru/news/2026/12/08/kerzhakov-soglasovan-na-post-glavy-sportkomiteta-lenoblasti/",
-    "excerpt": "Кержаков согласован на пост главы спорткомитета Ленобласти"
-  },
-  {
     "title": "В России предложили расширить программу «Семейный автомобиль»",
     "source": "lenta.ru",
     "time": "2026-12-08T08:11:12+00:00",
     "link": "https://lenta.ru/news/2026/12/08/v-rossii-predlozhili-rasshirit-programmu-semeynyy-avtomobil/",
     "excerpt": "В России предложили расширить программу «Семейный автомобиль»"
+  },
+  {
+    "title": "Кержаков согласован на пост главы спорткомитета Ленобласти",
+    "source": "lenta.ru",
+    "time": "2026-12-08T08:11:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/kerzhakov-soglasovan-na-post-glavy-sportkomiteta-lenoblasti/",
+    "excerpt": "Кержаков согласован на пост главы спорткомитета Ленобласти"
   },
   {
     "title": "УЕФА разрешил сборной Белоруссии играть при зрителях",
@@ -1078,13 +2534,6 @@
     "excerpt": "МИД: Россия ни разу не отказывалась от переговоров, их срывали страны НАТО"
   },
   {
-    "title": "В России заметно упал спрос на работников в ключевых отраслях",
-    "source": "lenta.ru",
-    "time": "2026-12-08T07:41:26+00:00",
-    "link": "https://lenta.ru/news/2026/12/08/v-rossii-zametno-upal-spros-na-rabotnikov-v-klyuchevyh-otraslyah/",
-    "excerpt": "В России заметно упал спрос на работников в ключевых отраслях"
-  },
-  {
     "title": "Модель Хейли Бибер вышла в свет в оголяющем тело платье",
     "source": "lenta.ru",
     "time": "2026-12-08T07:41:22+00:00",
@@ -1097,6 +2546,13 @@
     "time": "2026-12-08T07:41:12+00:00",
     "link": "https://rg.ru/2026/12/08/filippo-zelenskij-svoim-zaiavleniem-o-le-pen-vmeshivaetsia-v-dela-francii.html",
     "excerpt": "Владимир Зеленский своим заявлением о Марин Ле Пен вмешивается во внутренние дела Франции, заявил на своей странице в социальной сети X ( заблокирована в РФ ) французский кандидат в президенты, лидер партии \"Патриоты\" Флориан Филиппо."
+  },
+  {
+    "title": "В России заметно упал спрос на работников в ключевых отраслях",
+    "source": "lenta.ru",
+    "time": "2026-12-08T07:41:00+00:00",
+    "link": "https://lenta.ru/news/2026/12/08/v-rossii-zametno-upal-spros-na-rabotnikov-v-klyuchevyh-otraslyah/",
+    "excerpt": "В России заметно упал спрос на работников в ключевых отраслях"
   },
   {
     "title": "Кило за сотку: обзор ноутбука Lunnen Airis",
@@ -32611,460 +34067,5 @@
     "time": "2026-12-05T10:01:44+00:00",
     "link": "https://ria.ru/20261205/mi-6-2136333461.html",
     "excerpt": "Глава МI-6 сделала заявление о поражении России"
-  },
-  {
-    "title": "Off the Record: The death of the European socialist",
-    "source": "euronews.com",
-    "time": "2026-12-05T10:00:26+00:00",
-    "link": "https://www.euronews.com/2026/12/05/off-the-record-the-death-of-the-european-socialist",
-    "excerpt": "In this week's newsletter, Euronews political correspondent Jorge Liboreiro dissects the demise of European socialism – and asks whether Denmark holds the key to its resurrection (\"return hubs\" included)."
-  },
-  {
-    "title": "Раскрыты последствия удара российских войск по Каневской дамбе на Украине",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:59:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/raskryty-posledstviya-udara-rossiyskih-voysk-po-kanevskoy-dambe-na-ukraine/",
-    "excerpt": "Раскрыты последствия удара российских войск по Каневской дамбе на Украине"
-  },
-  {
-    "title": "В День Волонтера Собянин поблагодарил москвичей - членов волонтерского движения",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:58:07+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-cfo/v-den-volontera-sobianin-poblagodaril-moskvichej-chlenov-volonterskogo-dvizheniia.html",
-    "excerpt": "Обращаясь к этим горожанам в своем канале, мэр Москвы Сергей Собянин написал: \"Спасибо всем, кто помогает\"."
-  },
-  {
-    "title": "Умер оперный певец \"Геликон-оперы\" Александр Киселев",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:57:22+00:00",
-    "link": "https://ria.ru/20261205/kiselev-2136332813.html",
-    "excerpt": "Умер оперный певец \"Геликон-оперы\" Александр Киселев"
-  },
-  {
-    "title": "Binance запустила программу постквантовой защиты блокчейна",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:56:20+00:00",
-    "link": "https://rg.ru/2026/12/05/binance-zapustila-programmu-postkvantovoj-zashchity-blokchejna.html",
-    "excerpt": "Криптовалютная биржа Binance запускает программу поддержки разработок в сфере постквантовой криптографии. Стартовый объем финансирования - не менее $10 млн. Цель инициативы - заранее подготовить криптоиндустрию к возможным угрозам, которые могут…"
-  },
-  {
-    "title": "Омбудсмен рассказала о состоянии брата умершей в Вологде девочки",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:52:30+00:00",
-    "link": "https://ria.ru/20261205/vologda-2136332441.html",
-    "excerpt": "Омбудсмен рассказала о состоянии брата умершей в Вологде девочки"
-  },
-  {
-    "title": "Украину не пригласили на саммит G20 в США. Как это может быть связано с Путиным?",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:51:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/long-ukrainu-ne-priglasili-na-sammit-g20-v-ssha-kak-eto-mozhet-byt-svyazano-s-putinym/",
-    "excerpt": "Украину не пригласили на саммит G20 в США. Как это может быть связано с Путиным?"
-  },
-  {
-    "title": "Trump names Mike Waltz as new White House press secretary",
-    "source": "euronews.com",
-    "time": "2026-12-05T09:49:54+00:00",
-    "link": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
-    "excerpt": "The appointment comes as Trump faces an incoming Democratic-controlled Congress preparing to launch investigations into his administration."
-  },
-  {
-    "title": "Наталья Сергунина: Фестиваль \"Путешествие в Рождество\" начнется 11 декабря",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:49:01+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-cfo/natalia-sergunina-festival-puteshestvie-v-rozhdestvo-nachnetsia-11-dekabria.html",
-    "excerpt": "В рамках проекта \"Зима в Москве\" с 11 декабря по 10 января будет проходить фестиваль \"Путешествие в Рождество\". Жителям и гостям столицы в разных районах предложат присоединиться к благотворительным инициативам, посетить спектакли и концерты,…"
-  },
-  {
-    "title": "На юг России обрушились снегопады. Как устраняют последствия непогоды",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:48:10+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-ufo/na-iug-rossii-obrushilis-snegopady-kak-ustraniaiut-posledstviia-nepogody.html",
-    "excerpt": "Снегопады в южных регионах России: обстановка на трассах в Ростовской, Астраханской областях и Калмыкии."
-  },
-  {
-    "title": "В Новокузнецке мальчик утонул в реке",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:48:07+00:00",
-    "link": "https://ria.ru/20261205/novokuznetsk-2136332003.html",
-    "excerpt": "В Новокузнецке мальчик утонул в реке"
-  },
-  {
-    "title": "Собянин поздравил москвичей с 85-й годовщиной Битвы под Москвой",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:48:04+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-cfo/sobianin-pozdravil-moskvichej-s-85-j-godovshchinoj-bitvy-pod-moskvoj.html",
-    "excerpt": "Поздравляя москвичей с исторически важной датой для хода всей Великой Отечественной войны, мэр Москвы Сергей Собянин написал в своем канале: \"Битва под Москвой навсегда останется в наших сердцах символом мужества, стойкости и единства. Это было одно…"
-  },
-  {
-    "title": "Самолет-разведчик США ведет патрулирование у границ Калининградской области",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:45:24+00:00",
-    "link": "https://ria.ru/20261205/samolet-razvedchik-2136331832.html",
-    "excerpt": "Самолет-разведчик США ведет патрулирование у границ Калининградской области"
-  },
-  {
-    "title": "Зеленский выступил с заявлением после массированного ночного удара России",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:43:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/zelenskiy-vystupil-s-zayavleniem-posle-massirovannogo-nochnogo-udara-rossii/",
-    "excerpt": "Зеленский выступил с заявлением после массированного ночного удара России"
-  },
-  {
-    "title": "Прокуратура рассказала о состоянии ребенка, пострадавшего в ДТП на Урале",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:40:52+00:00",
-    "link": "https://ria.ru/20261205/rebenok-2136331238.html",
-    "excerpt": "Прокуратура рассказала о состоянии ребенка, пострадавшего в ДТП на Урале"
-  },
-  {
-    "title": "Лавров выступит на Дохийском форуме в 14:30",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:40:10+00:00",
-    "link": "https://ria.ru/20261205/lavrov-2136331078.html",
-    "excerpt": "Лавров выступит на Дохийском форуме в 14:30"
-  },
-  {
-    "title": "Трамп пообещал встретиться с Ким Чен Ыном \"достаточно скоро\"",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:38:07+00:00",
-    "link": "https://rg.ru/2026/12/05/tramp-poobeshchal-vstretitsia-s-kim-chen-ynom-dostatochno-skoro.html",
-    "excerpt": "Президент США Дональд Трамп вновь заявил о хороших отношениях с лидером КНДР Ким Чен Ыном и выразил намерение встретиться с ним в ближайшее время."
-  },
-  {
-    "title": "Осужденный за рекордную в России взятку бывший следователь объявил голодовку",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:38:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/osuzhdennyy-za-rekordnuyu-v-rossii-vzyatku-byvshiy-sledovatel-ob-yavil-golodovku/",
-    "excerpt": "Осужденный за рекордную в России взятку бывший следователь объявил голодовку"
-  },
-  {
-    "title": "Бабушка детей из семьи в Вологде, где умерла девочка, оформила опеку",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:37:48+00:00",
-    "link": "https://ria.ru/20261205/babushka-2136330524.html",
-    "excerpt": "Бабушка детей из семьи в Вологде, где умерла девочка, оформила опеку"
-  },
-  {
-    "title": "Российский депутат сравнил власти Эстонии с шелудивым псом",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:37:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/rossiyskiy-deputat-sravnil-vlasti-estonii-s-sheludivym-psom/",
-    "excerpt": "Российский депутат сравнил власти Эстонии с шелудивым псом"
-  },
-  {
-    "title": "Постпред США при НАТО Уитакер ответил на вопрос о возможной блокаде Калининграда",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:36:01+00:00",
-    "link": "https://rg.ru/2026/12/05/postpred-ssha-pri-nato-uitaker-otvetil-na-vopros-o-vozmozhnoj-blokade-kaliningrada.html",
-    "excerpt": "Постоянный представитель США при НАТО Мэттью Уитакер заявил в интервью радио LRT, что альянс не планирует каких-либо действий, угрожающих России."
-  },
-  {
-    "title": "КСИР захватили беспилотный плавательный аппарат армии США",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:32:59+00:00",
-    "link": "https://ria.ru/20261205/ksir-2136325843.html",
-    "excerpt": "КСИР захватили беспилотный плавательный аппарат армии США"
-  },
-  {
-    "title": "Два человека погибли в ДТП с грузовиками в Псковской области",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:32:26+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-szfo/dva-cheloveka-pogibli-v-dtp-s-gruzovikami-v-pskovskoj-oblasti.html",
-    "excerpt": "Полиция Невеля выясняет причины смертельной аварии, произошедшей ночью, сообщает УМВД по Псковской области."
-  },
-  {
-    "title": "Трудовых мигрантов обяжут содержать себя и семью с 2027 года",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:30:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/trudovyh-migrantov-obyazhut-soderzhat-sebya-i-semyu-s-2027-goda/",
-    "excerpt": "Трудовых мигрантов обяжут содержать себя и семью с 2027 года"
-  },
-  {
-    "title": "На Урале прошел аукцион в пользу благотворительных проектов",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:27:19+00:00",
-    "link": "https://rg.ru/2026/12/05/na-urale-proshel-aukcion-v-polzu-blagotvoritelnyh-proektov.html",
-    "excerpt": "На благотворительном вечере Екатерининской Ассамблеи (это ежегодный проект Свердловского областного Союза промышленников и предпринимателей - СОСПП), который завершился ближе к полуночи, было собрано 160,5 миллиона рублей. Эти средства в виде…"
-  },
-  {
-    "title": "Разведка Южной Кореи: Спутник КНДР продолжает летать вокруг Земли",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:26:03+00:00",
-    "link": "https://rg.ru/2026/12/05/razvedka-iuzhnoj-korei-sputnik-kndr-prodolzhaet-letat-vokrug-zemli.html",
-    "excerpt": "Запущенный Северной Кореей в ноябре 2023 года военный разведывательный спутник \"Маллигён-1\" продолжает находиться на низкой околоземной орбите, совершая около 15 оборотов вокруг Земли в сутки. Об этом сообщило информагентство \"Ёнхап\" со ссылкой на…"
-  },
-  {
-    "title": "В Дохе подписали Декларацию о защите посредничества во время конфликтов",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:25:25+00:00",
-    "link": "https://ria.ru/20261205/deklaratsija-2136325001.html",
-    "excerpt": "В Дохе подписали Декларацию о защите посредничества во время конфликтов"
-  },
-  {
-    "title": "Аэропорты Люблина и Жешува в Польше возобновили работу",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:25:22+00:00",
-    "link": "https://ria.ru/20261205/aeroporty-2136324844.html",
-    "excerpt": "Аэропорты Люблина и Жешува в Польше возобновили работу"
-  },
-  {
-    "title": "Елистратов стал третьим на этапе Мирового тура по шорт-треку в Пекине",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:24:43+00:00",
-    "link": "https://ria.ru/20261205/eslistratov-2136324723.html",
-    "excerpt": "Елистратов стал третьим на этапе Мирового тура по шорт-треку в Пекине"
-  },
-  {
-    "title": "Глава МАГАТЭ анонсировал прекращение огня в районе Запорожской АЭС",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:24:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/glava-magate-anonsiroval-prekraschenie-ognya-v-rayone-zaporozhskoy-aes/",
-    "excerpt": "Глава МАГАТЭ анонсировал прекращение огня в районе Запорожской АЭС"
-  },
-  {
-    "title": "Москалькова поздравила в День добровольца людей с \"по-настоящему большим сердцем\"",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:21:09+00:00",
-    "link": "https://rg.ru/2026/12/05/moskalkova-pozdravila-v-den-dobrovolca-liudej-s-po-nastoiashchemu-bolshim-serdcem.html",
-    "excerpt": "Полномочный представитель Госдумы в Конституционном суде Российской Федерации Татьяна Москалькова отметила ту колоссальную силу, которую представляет собой волонтерское движение в стране."
-  },
-  {
-    "title": "На борту \"Суперджета\" сняли короткометражный фильм",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:19:59+00:00",
-    "link": "https://rg.ru/2026/12/05/na-bortu-superdzheta-sniali-korotkometrazhnyj-film.html",
-    "excerpt": "На борту настоящего \"Суперджета\" сняли художественный фильм \"Турбулентность\". Короткометражка создана при поддержке \"Ростеха\" и Института развития интернета, режиссером картины выступила Агния Чепурина, сценаристом - Анастасия Безрукова, сообщили в…"
-  },
-  {
-    "title": "У берегов Курил произошли два землетрясения магнитудой 4,1",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:19:51+00:00",
-    "link": "https://ria.ru/20261205/zemletryasenie-2136324442.html",
-    "excerpt": "У берегов Курил произошли два землетрясения магнитудой 4,1"
-  },
-  {
-    "title": "Европа не настроена на мирное урегулирование на Украине, заявил Мирошник",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:18:22+00:00",
-    "link": "https://ria.ru/20261205/evropa-2136324087.html",
-    "excerpt": "Европа не настроена на мирное урегулирование на Украине, заявил Мирошник"
-  },
-  {
-    "title": "Лили Коллинз сыграет Одри Хепбёрн в фильме о съемках \"Завтрака у Тиффани\"",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:18:09+00:00",
-    "link": "https://rg.ru/2026/12/05/lili-kollinz-sygraet-odri-hepbyorn-v-filme-o-semkah-zavtraka-u-tiffani.html",
-    "excerpt": "Новость о том, что актриса Лили Коллинз сыграет суперзвезду 60-х Одри Хепбёрн, вызвала предсказуемую реакцию: \"Не замахивайтесь на святое!\" Однако новый голливудский проект, получивший официальное название Golightly, - не попытка переснять всеми…"
-  },
-  {
-    "title": "Генсек ООН счел Европу «не настолько важной»",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:18:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/gensek-oon-schel-evropu-ne-nastolko-vazhnoy/",
-    "excerpt": "Генсек ООН счел Европу «не настолько важной»"
-  },
-  {
-    "title": "Минск на два дня стал столицей танцевального спорта",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:18:00+00:00",
-    "link": "https://rg.ru/2026/12/05/minsk-na-dva-dnia-stal-stolicej-tancevalnogo-sporta.html",
-    "excerpt": "Первый в истории Беларуси официальный чемпионат мира по танцевальному спорту Alliance Trophy 2026 приглашает зрителей столицы на двухдневные соревнования, которые пройдут в выходные дни, информирует 5 декабря БЕЛТА ."
-  },
-  {
-    "title": "Ракетные удары ВС РФ по целям в Киеве попали на видео",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:16:08+00:00",
-    "link": "https://rg.ru/2026/12/05/raketnye-udary-vs-rf-po-celiam-v-kieve-popali-na-video.html",
-    "excerpt": "В Сети появились кадры ночного массированного удара ВС РФ по целям в Киеве."
-  },
-  {
-    "title": "МАГАТЭ будет контролировать поставки дизтоплива на Запорожскую АЭС",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:14:46+00:00",
-    "link": "https://ria.ru/20261205/magate-2136321901.html",
-    "excerpt": "МАГАТЭ будет контролировать поставки дизтоплива на Запорожскую АЭС"
-  },
-  {
-    "title": "Снегопад оставил Таганрог без электробусов, а Ростов потратил 1000 тонн реагента",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:14:00+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-ufo/snegopad-ostavil-taganrog-bez-elektrobusov-a-rostov-potratil-1000-tonn-reagenta.html",
-    "excerpt": "Под влиянием холодного воздуха с востока большая часть Ростовской области оказалась во власти снегопада и морозов. Температура воздуха упала от −3 до −15 градусов, а в ночь с пятницы на субботу выпало 4 мм осадков."
-  },
-  {
-    "title": "NBC: США оттягивают поставку Украине перехватчиков для Patriot",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:12:46+00:00",
-    "link": "https://ria.ru/20261205/pentagon-2136321427.html",
-    "excerpt": "NBC: США оттягивают поставку Украине перехватчиков для Patriot"
-  },
-  {
-    "title": "МАГАТЭ заявило о начале ремонтных работ на Запорожской АЭС",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:11:55+00:00",
-    "link": "https://ria.ru/20261205/magate-2136321266.html",
-    "excerpt": "МАГАТЭ заявило о начале ремонтных работ на Запорожской АЭС"
-  },
-  {
-    "title": "\"Кузбасс\" обыграл \"Байкальских соколов\" в матче ЧР по бенди",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:07:26+00:00",
-    "link": "https://ria.ru/20261205/kuzbass-2136319740.html",
-    "excerpt": "\"Кузбасс\" обыграл \"Байкальских соколов\" в матче ЧР по бенди"
-  },
-  {
-    "title": "Гонорар Надежды Бабкиной вырос на миллионы рублей",
-    "source": "lenta.ru",
-    "time": "2026-12-05T09:06:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/gonorar-nadezhdy-babkinoy-vyros-na-milliony-rubley/",
-    "excerpt": "Гонорар Надежды Бабкиной вырос на миллионы рублей"
-  },
-  {
-    "title": "В ЕР выступили за расширение мер поддержки волонтеров",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:05:18+00:00",
-    "link": "https://ria.ru/20261205/er-2136319520.html",
-    "excerpt": "В ЕР выступили за расширение мер поддержки волонтеров"
-  },
-  {
-    "title": "У Запорожской АЭС вступил в силу девятый режим тишины",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:02:36+00:00",
-    "link": "https://ria.ru/20261205/aes-2136319341.html",
-    "excerpt": "У Запорожской АЭС вступил в силу девятый режим тишины"
-  },
-  {
-    "title": "Мария Львова-Белова поблагодарила волонтеров России",
-    "source": "rg.ru",
-    "time": "2026-12-05T09:01:00+00:00",
-    "link": "https://rg.ru/2026/12/05/mariia-lvova-belova-poblagodarila-volonterov-rossii.html",
-    "excerpt": "Уполномоченный по правам ребенка при президенте РФ Мария Львова-Белова поздравила сотни тысяч жителей нашей страны с Днем добровольца России, всех, кто помогает другим. Она знает о чем говорит, потому что сама начинала с такой деятельности, помогая…"
-  },
-  {
-    "title": "В Международной федерации конного спорта избрали нового президента",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:00:06+00:00",
-    "link": "https://ria.ru/20261205/prezident-2136319115.html",
-    "excerpt": "В Международной федерации конного спорта избрали нового президента"
-  },
-  {
-    "title": "Гарбузов: производители Москвы расширили продукцию для зимнего отдыха",
-    "source": "ria.ru",
-    "time": "2026-12-05T09:00:00+00:00",
-    "link": "https://ria.ru/20261205/garbuzov-2136212141.html",
-    "excerpt": "Гарбузов: производители Москвы расширили продукцию для зимнего отдыха"
-  },
-  {
-    "title": "Большунов выиграл \"разделку\" на этапе Кубка России",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:59:19+00:00",
-    "link": "https://ria.ru/20261205/bolshunov-2136318984.html",
-    "excerpt": "Большунов выиграл \"разделку\" на этапе Кубка России"
-  },
-  {
-    "title": "Ремонт улицы Сергея Капицы завершили на юго-западе Москвы",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:59:00+00:00",
-    "link": "https://ria.ru/20261205/remont-2136339659.html",
-    "excerpt": "Ремонт улицы Сергея Капицы завершили на юго-западе Москвы"
-  },
-  {
-    "title": "Солист театра \"Геликон-опера\" Александр Киселев скончался в возрасте 57 лет",
-    "source": "rg.ru",
-    "time": "2026-12-05T08:58:04+00:00",
-    "link": "https://rg.ru/2026/12/05/solist-teatra-gelikon-opera-aleksandr-kiselev-skonchalsia-v-vozraste-57-let.html",
-    "excerpt": "В Москве умер солист театра \"Геликон-опера\" Александр Киселев. Ему было 57 лет. В театре новость назвали неожиданной и страшной: \"Большое горе в геликоновской семье - ушел из жизни великолепный, всеми любимый, талантливый Александр Киселев… Тяжело в…"
-  },
-  {
-    "title": "Синоптик Леус рассказал, где в столичном регионе самые большие сугробы",
-    "source": "rg.ru",
-    "time": "2026-12-05T08:56:20+00:00",
-    "link": "https://rg.ru/2026/12/05/reg-cfo/sinoptik-leus-rasskazal-gde-v-stolichnom-regione-samye-bolshie-sugroby.html",
-    "excerpt": "Самые высокие сугробы с начала нынешней зимы зафиксированы в подмосковном Волоколамске. Там высота снежного покрова достигла 24 см. Об этом в своем канале в Мах сообщил ведущий специалист центра погоды \"Фобос\" Михаил Леус ."
-  },
-  {
-    "title": "В Псковской области при столкновении грузовиков погибли два человека",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:55:06+00:00",
-    "link": "https://ria.ru/20261205/dtp-2136317851.html",
-    "excerpt": "В Псковской области при столкновении грузовиков погибли два человека"
-  },
-  {
-    "title": "В ГАИ назвали возможную причину ДТП с автобусом на Урале",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:54:12+00:00",
-    "link": "https://ria.ru/20261205/ural-2136317677.html",
-    "excerpt": "В ГАИ назвали возможную причину ДТП с автобусом на Урале"
-  },
-  {
-    "title": "Умер автор знаменитой заставки Windows XP фотограф Чарльз О'Риэр",
-    "source": "rg.ru",
-    "time": "2026-12-05T08:52:03+00:00",
-    "link": "https://rg.ru/2026/12/05/umer-avtor-znamenitoj-zastavki-windows-xp-fotograf-charlz-orier.html",
-    "excerpt": "Американский фотограф Чарльз \"Чак\" О'Риэр, подаривший миллионам пользователей компьютеров один из самых узнаваемых пейзажей в истории цифровой эпохи, скончался в возрасте 84 лет. Его снимок зеленых холмов под ярко-голубым небом под названием…"
-  },
-  {
-    "title": "Бравшая взятки главврач российской больницы избежала тюрьмы из-за одного обстоятельства",
-    "source": "lenta.ru",
-    "time": "2026-12-05T08:51:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/bravshaya-vzyatki-glavvrach-rossiyskoy-bolnitsy-izbezhala-tyurmy-iz-za-odnogo-obstoyatelstva/",
-    "excerpt": "Бравшая взятки главврач российской больницы избежала тюрьмы из-за одного обстоятельства"
-  },
-  {
-    "title": "В России высказались об интересе Запада к Калининграду",
-    "source": "lenta.ru",
-    "time": "2026-12-05T08:48:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/v-rossii-vyskazalis-ob-interese-zapada-k-kaliningradu/",
-    "excerpt": "В России высказались об интересе Запада к Калининграду"
-  },
-  {
-    "title": "Россиянка завоевала бронзу на этапе Кубка мира по фристайлу",
-    "source": "lenta.ru",
-    "time": "2026-12-05T08:47:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/orlova-zavoevala-bronzu-na-etape-kubka-mira-po-fristaylu/",
-    "excerpt": "Россиянка завоевала бронзу на этапе Кубка мира по фристайлу"
-  },
-  {
-    "title": "Генсек ООН назвал присутствие трех европейских стран в Совбезе чрезмерным",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:46:33+00:00",
-    "link": "https://ria.ru/20261205/prisutstvie-2136317374.html",
-    "excerpt": "Генсек ООН назвал присутствие трех европейских стран в Совбезе чрезмерным"
-  },
-  {
-    "title": "Посол Бердыев: Россия примет участие в бизнес-мероприятиях G20 в Майами",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:46:23+00:00",
-    "link": "https://ria.ru/20261205/sammit-2136317214.html",
-    "excerpt": "Посол Бердыев: Россия примет участие в бизнес-мероприятиях G20 в Майами"
-  },
-  {
-    "title": "На Мадагаскаре выдали ордер на арест экс-президента и премьера",
-    "source": "rg.ru",
-    "time": "2026-12-05T08:46:14+00:00",
-    "link": "https://rg.ru/2026/12/05/na-madagaskare-vydali-order-na-arest-eks-prezidenta-i-premera.html",
-    "excerpt": "Антикоррупционный суд Мадагаскара распорядился арестовать бывшего президента страны Андри Радзуэлину и экс-премьер-министра Кристиана Нцая. Им вменяют финансирование терроризма и приобретение оружия для ведения боевых действий. Об этом сообщило…"
-  },
-  {
-    "title": "Отказался от возвращения в Россию. Почему Тарасенко выбрал Нью-Йорк",
-    "source": "ria.ru",
-    "time": "2026-12-05T08:45:00+00:00",
-    "link": "https://ria.ru/20261205/khokkey-2136309269.html",
-    "excerpt": "Отказался от возвращения в Россию. Почему Тарасенко выбрал Нью-Йорк"
-  },
-  {
-    "title": "«Зенит» сыграет с «Балтикой» в решающем туре года",
-    "source": "lenta.ru",
-    "time": "2026-12-05T08:45:00+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/zenit-sygraet-s-baltikoy-v-reshayuschem-ture-goda/",
-    "excerpt": "«Зенит» сыграет с «Балтикой» в решающем туре года"
-  },
-  {
-    "title": "Россияне стали жаловаться на «вирусную карусель»",
-    "source": "lenta.ru",
-    "time": "2026-12-05T08:44:41+00:00",
-    "link": "https://lenta.ru/news/2026/12/05/rossiyane-stali-zhalovatsya-na-virusnuyu-karusel/",
-    "excerpt": "Россияне стали жаловаться на «вирусную карусель»"
   }
 ]
